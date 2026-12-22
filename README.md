@@ -1,0 +1,108 @@
+# Robotic Bricks Bundle
+
+72 custom parts for building micro:bit robots in [BrickLink Studio](https://www.bricklink.com/v3/studio/download.page) (Stud.io) and [BrickCraft](https://github.com/ikaros-ch/brickcraft): ELECFREAKS boards, robots, motors, sensors, cables and a few kit pieces.
+
+## Install
+
+1. Close Stud.io.
+2. Download this repository (**Code > Download ZIP**) and unpack it.
+3. Copy the folders `parts`, `connectivity` and `collider` into Stud.io's custom parts folder. Make the folder if it isn't there:
+   - Windows: `%LOCALAPPDATA%\Stud.io\CustomParts`
+   - Mac: `~/.local/share/Stud.io/CustomParts` (a hidden folder; not tested)
+4. Open Stud.io and search for a part by its name in the tables below.
+
+BrickCraft reads the same folder. In Stud.io 2.26.11 on Windows, a model with all these parts opens without errors.
+
+## Cables and sockets
+
+In Stud.io most parts snap together by their pins and holes. Place these by hand, as they have no connection data there: TPBot, the Nezha Expansion Board V1, the Octopus OLED Display, the cables, maps and stickers, the screws and nut, the screwdriver and the pin puller. The cables are straight and rigid. Sockets and bending cables are part of BrickCraft itself: RJ11, servo and motor cables from version 5.1.1, and micro:bit slots, 3-pin cables and I2C cables from the version after that.
+
+## Boards, robots, motors and sensors
+
+51 files that came without an author or a licence. They look like ELECFREAKS' own models of their products. Most of their connection files (pins and holes) are rewritten here in the format that Stud.io reads from its custom parts folder; the connections are the same.
+
+| Part | Name in Stud.io | File |
+|---|---|---|
+| 4-Channel Line-Tracking Sensor | 四路巡线 | `mbbb97f15_2022429_102206` |
+| 4-Digit 7-Segment Display | 7段4位数码管 | `mbbb97f15_2022721_045623` |
+| AI Camera | AI摄像头 | `mbbb97f15_2022421_065204` |
+| BBC micro:bit | microbit | `mab683cca_20211022_103853` |
+| BME280 Environment Sensor | BME280 | `bme280` |
+| Button Module | 按钮 | `mab683cca_20211019_085740` |
+| Colour Sensor | 颜色识别传感器 | `m74022ba7_202559_030054` |
+| Crash Sensor | 碰撞传感器 | `mab683cca_20211019_075848` |
+| Cutebot Pro | Cutebot Pro | `m74022ba7_20231226_093942` |
+| DHT11 Temperature and Humidity Sensor | DHT11 | `mab683cca_20211019_090316` |
+| Dust Sensor | 灰尘传感器 | `mbbb97f15_2022119_065438` |
+| Electromagnet | 电磁铁 | `m74022ba7_20241219_062602` |
+| Fan Module | 风扇 | `mab683cca_20211019_091024` |
+| Gesture Sensor | 手势识别 | `mab683cca_20211021_064122` |
+| LED Module (green) | LED-绿 | `mab683cca_20211019_080822` |
+| LED Module (red) | LED-红 | `mab683cca_20211019_094708` |
+| LED Module (yellow) | LED-黄 | `mab683cca_20211019_073750` |
+| LED Ring | 灯环 | `mab683cca_20211019_081911` |
+| Light Sensor | 光线 | `mab683cca_20211019_083559` |
+| Line-Tracking Sensor | 巡线传感器 | `mab683cca_20211019_080303` |
+| M3×10 Screw | M3×10螺丝 | `m74022ba7_20231225_063515` |
+| MQ2 Gas Sensor | MQ2 | `m74022ba7_202559_021937` |
+| Nezha Expansion Board V1 | 哪吒扩展板V1 | `mab683cca_20211016_113542` |
+| Nezha Pro Breakout Board (V2) | UntitledModel | `me67ba613_2024627_030005` |
+| Nezha Pro Smart Motor | Untitled Model | `me67ba613_2024626_090145` |
+| Noise Sensor | 噪音 | `mab683cca_20211019_083344` |
+| OLED Display | OLED | `mab683cca_20211019_090036` |
+| Pin with 3 Holes | 三孔两头销 | `mbbb97f15_2023131_040733` |
+| PIR Motion Sensor | 人体红外 | `mab683cca_20211019_082829` |
+| Planet Series 8×16 LED Matrix | 行星系列传感器8×16点阵屏 | `mbbb97f15_2022929_111254` |
+| Planet Series Laser Module | 行星系列传感器激光头 | `mbbb97f15_2022929_103139` |
+| Planet Series MP3 Module | 行星系列传感器MP3 | `mbbb97f15_2022929_103734` |
+| PM2.5 Sensor | PM2.5 | `mdf390ccd_20221121_021140` |
+| Potentiometer | 电位器 | `mab683cca_20211019_060723` |
+| PS2 Receiver | PS2 | `m74022ba7_20241219_061457` |
+| RFID Module | RFID | `mbbb97f15_20221112_042924` |
+| Right-Angle Beam 2×3 | 2X3直角梁 | `mbbb97f15_202324_053230` |
+| Servo | 单个舵机模型 | `mab683cca_2021910_041354` |
+| Soil Moisture Sensor | 土壤 | `mab683cca_20211019_083750` |
+| Steering Beam 13 Holes | 13孔转向梁 | `m74022ba7_20241125_104304` |
+| Steering Beam 5 Holes | 5孔转向梁 | `mbbb97f15_2023131_093246` |
+| Steering Beam 9 Holes | 9孔转向梁 | `m74022ba7_20241125_033054` |
+| TPBot | TPBOT | `m74022ba7_2023411_063952` |
+| U-Shaped Beam | U型梁 | `mbbb97f15_2023131_065248` |
+| Ultrasonic Sensor | 超声波传感器 | `m74022ba7_20231228_120224` |
+| Ultrasonic Sensor | 超声波 | `mab683cca_20211019_074636` |
+| UV Sensor | 紫外线传感器 | `mbbb97f15_20221025_054703` |
+| Voice Recognition Module | 语音识别模块 | `mbbb97f15_2022922_044957` |
+| Water Level Sensor | 水位传感器 | `mab683cca_20211019_084558` |
+| Wi-Fi Module | WIFI模块 | `m74022ba7_202559_113240` |
+| Wukong Expansion Board | wukong~2 | `m637a72ab_202199_032235` |
+
+## Added for BrickCraft
+
+21 parts made with BrickCraft. The servos, the DC motor and Cutebot Pro with Ports are changed copies of models from the table above.
+
+| Part | Name in Stud.io | File |
+|---|---|---|
+| 3-Pin Cable | 3-Pin Cable | `bc-flex-3pin-cable` |
+| 4-Pin I2C Cable | 4-Pin I2C Cable | `bc-flex-4pin-cable` |
+| Cross Screwdriver | Cross Screwdriver | `kit-screwdriver` |
+| Cutebot Pro with Ports | Cutebot Pro with Ports | `cutebot-pro-ports` |
+| DC Motor Cable | DC Motor Cable | `bc-flex-motor-cable` |
+| Geekservo Continuous Servo, Green | Geekservo Continuous Servo, Green | `geekservo-continuous-green` |
+| Line Tracking Map | Line Tracking Map | `nezha-line-map` |
+| Nezha DC Motor | Nezha DC Motor | `nezha-dc-motor` |
+| Nezha Servo | Nezha Servo | `nezha-servo` |
+| Nut M4 | Nut M4 | `kit-nut` |
+| Octopus Line-Following Sensor | Octopus Line-Following Sensor | `octopus-line-sensor` |
+| Octopus OLED Display | Octopus OLED Display | `octopus-oled` |
+| Octopus Water Level Sensor | Octopus Water Level Sensor | `octopus-water-sensor` |
+| Pin Puller | Pin Puller | `kit-pin-puller` |
+| RJ11 Cable | RJ11 Cable | `bc-flex-rj11-cable` |
+| RJ11 Cable 40 cm | RJ11 Cable 40 cm | `bc-flex-rj11-cable-400` |
+| Screw M4 x 16 Countersunk Cross Head | Screw M4 x 16 Countersunk Cross Head | `kit-screw` |
+| Servo Cable | Servo Cable | `bc-flex-servo-cable` |
+| Sonar:bit Ultrasonic Sensor | Sonar:bit Ultrasonic Sensor | `octopus-sonar-bit` |
+| Space Map | Space Map | `kit-space-map` |
+| Space Stickers | Space Stickers | `kit-space-stickers` |
+
+## Credits
+
+The product models and designs belong to [ELECFREAKS](https://www.elecfreaks.com). This is a fan-made bundle: it isn't made or endorsed by ELECFREAKS, the LEGO Group, BrickLink or the Micro:bit Educational Foundation.
