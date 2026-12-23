@@ -47,6 +47,10 @@ In BrickCraft, *Flexible* gets five cables: RJ11, servo, motor, 3-pin and 4-pin 
 
 In Stud.io most parts snap together by their pins and holes. Place these by hand, as they have no connection data there: TPBot, the Octopus OLED Display, the cables, maps and stickers, the screws and nut, the screwdriver and the pin puller. The cables are straight and rigid.
 
+## Lights
+
+In BrickCraft, the lights of the Nezha V1, Nezha Pro and Wukong boards, the LED modules, the LED ring and the OLED screen can be switched one by one: select the part and tick them under *Lights* at the side, each in its own colour and brightness.
+
 ## My bundles
 
 | Bundle | What is in it | Get it |
