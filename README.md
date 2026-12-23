@@ -6,7 +6,7 @@
 
 ## Install in BrickCraft
 
-This needs BrickCraft 5.3.1 or later. If yours is older, use *Help > Check for Updates* first, or download it from [BrickCraft's releases](https://github.com/ikaros-ch/brickcraft/releases).
+This needs BrickCraft 5.4.0 or later. If yours is older, use *Help > Check for Updates* first, or download it from [BrickCraft's releases](https://github.com/ikaros-ch/brickcraft/releases).
 
 1. Download `robotic-bricks.brick` and double-click it, or drop it on BrickCraft's window. You can also install it from the list in *File > Import > Bundles of parts (.brick)…*.
 2. The parts are in the palette under *Custom*, the cables in *Flexible*, and the [palettes](#palettes) in the dropdown above the parts.
@@ -49,15 +49,15 @@ In Stud.io most parts snap together by their pins and holes. Place these by hand
 
 ## Lights
 
-In BrickCraft, the lights of the Nezha V1, Nezha Pro and Wukong boards, the LED modules, the LED ring and the OLED screen can be switched one by one: select the part and tick them under *Lights* at the side, each in its own colour and brightness.
+In BrickCraft, the lights of the Nezha V1, Nezha Pro and Wukong boards, the LED modules, the LED ring and the OLED screen can be switched one by one: select the part and tick them under *Lights* at the side, each in its own colour and brightness. The LEDs of the BBC micro:bit, the 4-Digit 7-Segment Display and the 8×16 LED Matrix are shown as a picture there: choose a colour and draw on it.
 
 ## My bundles
 
 | Bundle | What is in it | Get it |
 |---|---|---|
-| Robotic bricks | 72 parts for micro:bit robots, with their RJ11, 3-pin, I2C, servo and motor cables, and 5 palettes | [Download](https://github.com/ikaros-ch/robotic-bricks-bundle/releases/latest/download/robotic-bricks.brick) |
+| Robotic bricks | 72 parts for micro:bit robots, with their RJ11, 3-pin, I2C, servo and motor cables, their lights, and 5 palettes | [Download](https://github.com/ikaros-ch/robotic-bricks-bundle/releases/latest/download/robotic-bricks.brick) |
 
-A `.brick` file is a zip. This one holds the files of this repository: `parts`, `connectivity`, `collider` and `palettes` for both programs, and `bundle.json`, `part-extras.txt` and `flexible` with the names, sockets and cables for BrickCraft.
+A `.brick` file is a zip. This one holds the files of this repository: `parts`, `connectivity`, `collider` and `palettes` for both programs, and `bundle.json`, `part-extras.txt` and `flexible` with the names, sockets, lights and cables for BrickCraft.
 
 ## Boards, robots, motors and sensors
 

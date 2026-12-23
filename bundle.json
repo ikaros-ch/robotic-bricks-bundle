@@ -4,7 +4,7 @@
   "name": "Robotic bricks",
   "version": "1.1.0",
   "author": "ikaros-ch",
-  "about": "ELECFREAKS micro:bit boards, sensors, motors and servos (Nezha, Wukong, TPBot, PlanetX), with their RJ11, 3-pin, I2C, servo and motor cables, and palettes of four kits. Fan-made; not made or endorsed by ELECFREAKS.",
+  "about": "ELECFREAKS micro:bit boards, sensors, motors and servos (Nezha, Wukong, TPBot, PlanetX), with their RJ11, 3-pin, I2C, servo and motor cables, lights, and palettes of four kits. Fan-made; not made or endorsed by ELECFREAKS.",
   "page": "https://github.com/ikaros-ch/robotic-bricks-bundle",
-  "brickcraft": "5.3.1"
+  "brickcraft": "5.4.0"
 }
