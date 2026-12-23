@@ -1,8 +1,21 @@
 # Robotic Bricks Bundle
 
-72 custom parts for building micro:bit robots in [BrickLink Studio](https://www.bricklink.com/v3/studio/download.page) (Stud.io) and [BrickCraft](https://github.com/ikaros-ch/brickcraft): ELECFREAKS boards, robots, motors, sensors, cables and a few kit pieces.
+72 custom parts for building micro:bit robots in [BrickCraft](https://github.com/ikaros-ch/brickcraft) and [BrickLink Studio](https://www.bricklink.com/v3/studio/download.page) (Stud.io): ELECFREAKS boards, robots, motors, sensors, cables and a few kit pieces.
 
-## Install
+**[Download robotic-bricks.brick](https://github.com/ikaros-ch/robotic-bricks-bundle/releases/latest/download/robotic-bricks.brick)** (34 MB)
+
+## Install in BrickCraft
+
+This needs BrickCraft 5.3.0 or later. That version wasn't out yet when this bundle was released, on 23 December 2026; look at [BrickCraft's releases](https://github.com/ikaros-ch/brickcraft/releases).
+
+1. Download `robotic-bricks.brick` and double-click it, or drop it on BrickCraft's window. You can also install it from the list in *File > Import > Bundles of parts (.brick)…*.
+2. The parts are in the palette under *Custom*, and the cables in *Flexible*.
+
+*Remove* in the same Bundles window takes everything away again. Stud.io has the parts too after a restart, as both programs read the same folder.
+
+In BrickCraft 5.2.0 and earlier, copy the folders as described for Stud.io. Versions 5.1.1 and 5.2.0 have the RJ11, servo and motor cables built in, but not the micro:bit slots, 3-pin and 4-pin cables.
+
+## Install in Stud.io only
 
 1. Close Stud.io.
 2. Download this repository (**Code > Download ZIP**) and unpack it.
@@ -11,15 +24,25 @@
    - Mac: `~/.local/share/Stud.io/CustomParts` (a hidden folder; not tested)
 4. Open Stud.io and search for a part by its name in the tables below.
 
-BrickCraft reads the same folder. In Stud.io 2.26.11 on Windows, a model with all these parts opens without errors.
+In Stud.io 2.26.11 on Windows, models with these parts open without errors.
 
 ## Cables and sockets
 
-In Stud.io most parts snap together by their pins and holes. Place these by hand, as they have no connection data there: TPBot, the Nezha Expansion Board V1, the Octopus OLED Display, the cables, maps and stickers, the screws and nut, the screwdriver and the pin puller. The cables are straight and rigid. Sockets and bending cables are part of BrickCraft itself: RJ11, servo and motor cables from version 5.1.1, and micro:bit slots, 3-pin cables and I2C cables from the version after that.
+In BrickCraft, *Flexible* gets five cables: RJ11, servo, motor, 3-pin and 4-pin (I2C). Choose one, click the dot on a module, then the dot on the board. The cable has its plugs and bends again when you move a part. The micro:bit pushes into the slot of the Nezha Expansion Board V1, Nezha Pro Breakout Board, Wukong, Cutebot Pro and TPBot, and the OLED display's pins into the I2C header of the Wukong and the Cutebot Pro.
+
+In Stud.io most parts snap together by their pins and holes. Place these by hand, as they have no connection data there: TPBot, the Octopus OLED Display, the cables, maps and stickers, the screws and nut, the screwdriver and the pin puller. The cables are straight and rigid.
+
+## My bundles
+
+| Bundle | What is in it | Get it |
+|---|---|---|
+| Robotic bricks | 72 parts for micro:bit robots, with their RJ11, 3-pin, I2C, servo and motor cables | [Download](https://github.com/ikaros-ch/robotic-bricks-bundle/releases/latest/download/robotic-bricks.brick) |
+
+A `.brick` file is a zip. This one holds the files of this repository: `parts`, `connectivity` and `collider` for both programs, and `bundle.json`, `part-extras.txt` and `flexible` with the names, sockets and cables for BrickCraft.
 
 ## Boards, robots, motors and sensors
 
-51 files that came without an author or a licence. They look like ELECFREAKS' own models of their products. Most of their connection files (pins and holes) are rewritten here in the format that Stud.io reads from its custom parts folder; the connections are the same.
+51 files that came without an author or a licence. They look like ELECFREAKS' own models of their products. Most of their connection files (pins and holes) are rewritten here in the format that Stud.io reads from its custom parts folder; the connections are the same. The Nezha Expansion Board V1's connections, and the collision boxes of both Nezha boards, are new.
 
 | Part | Name in Stud.io | File |
 |---|---|---|
