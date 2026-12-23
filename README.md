@@ -1,15 +1,15 @@
 # Robotic Bricks Bundle
 
-72 custom parts for building micro:bit robots in [BrickCraft](https://github.com/ikaros-ch/brickcraft) and [BrickLink Studio](https://www.bricklink.com/v3/studio/download.page) (Stud.io): ELECFREAKS boards, robots, motors, sensors, cables and a few kit pieces.
+72 custom parts for building micro:bit robots in [BrickCraft](https://github.com/ikaros-ch/brickcraft) and [BrickLink Studio](https://www.bricklink.com/v3/studio/download.page) (Stud.io): ELECFREAKS boards, robots, motors, sensors, cables and a few kit pieces, with palettes of what is in four ELECFREAKS kits.
 
 **[Download robotic-bricks.brick](https://github.com/ikaros-ch/robotic-bricks-bundle/releases/latest/download/robotic-bricks.brick)** (34 MB)
 
 ## Install in BrickCraft
 
-This needs BrickCraft 5.3.0 or later. That version wasn't out yet when this bundle was released, on 23 December 2026; look at [BrickCraft's releases](https://github.com/ikaros-ch/brickcraft/releases).
+This needs BrickCraft 5.3.1 or later. If yours is older, use *Help > Check for Updates* first, or download it from [BrickCraft's releases](https://github.com/ikaros-ch/brickcraft/releases).
 
 1. Download `robotic-bricks.brick` and double-click it, or drop it on BrickCraft's window. You can also install it from the list in *File > Import > Bundles of parts (.brick)…*.
-2. The parts are in the palette under *Custom*, and the cables in *Flexible*.
+2. The parts are in the palette under *Custom*, the cables in *Flexible*, and the [palettes](#palettes) in the dropdown above the parts.
 
 *Remove* in the same Bundles window takes everything away again. Stud.io has the parts too after a restart, as both programs read the same folder.
 
@@ -22,9 +22,24 @@ In BrickCraft 5.2.0 and earlier, copy the folders as described for Stud.io. Vers
 3. Copy the folders `parts`, `connectivity` and `collider` into Stud.io's custom parts folder. Make the folder if it isn't there:
    - Windows: `%LOCALAPPDATA%\Stud.io\CustomParts`
    - Mac: `~/.local/share/Stud.io/CustomParts` (a hidden folder; not tested)
-4. Open Stud.io and search for a part by its name in the tables below.
+4. For the palettes, copy the files in `palettes` into Stud.io's folder for them, on Windows `%LOCALAPPDATA%\Stud.io\Buckets\Folders`.
+5. Open Stud.io and search for a part by its name in the tables below, or choose a palette.
 
 In Stud.io 2.26.11 on Windows, models with these parts open without errors.
+
+## Palettes
+
+Five palettes to choose from the dropdown above the parts, in BrickCraft and in Stud.io. The kits' parts are in their colours, with how many of each there are.
+
+| Palette | What is in it |
+|---|---|
+| ELECFREAKS Electronics | 55 boards, robots, motors, sensors and cables |
+| ELECFREAKS Nezha 48 in 1 Inventor's Kit | 84 kinds of piece |
+| ELECFREAKS Nezha Inventor's Kit V2 | 86 kinds of piece |
+| ELECFREAKS Nezha Pro Space Science Kit | 80 kinds of piece |
+| ELECFREAKS Wukong 32 in 1 Wonder Building Kit | 84 kinds of piece |
+
+If you already have a palette with one of these names, BrickCraft shows yours.
 
 ## Cables and sockets
 
@@ -36,9 +51,9 @@ In Stud.io most parts snap together by their pins and holes. Place these by hand
 
 | Bundle | What is in it | Get it |
 |---|---|---|
-| Robotic bricks | 72 parts for micro:bit robots, with their RJ11, 3-pin, I2C, servo and motor cables | [Download](https://github.com/ikaros-ch/robotic-bricks-bundle/releases/latest/download/robotic-bricks.brick) |
+| Robotic bricks | 72 parts for micro:bit robots, with their RJ11, 3-pin, I2C, servo and motor cables, and 5 palettes | [Download](https://github.com/ikaros-ch/robotic-bricks-bundle/releases/latest/download/robotic-bricks.brick) |
 
-A `.brick` file is a zip. This one holds the files of this repository: `parts`, `connectivity` and `collider` for both programs, and `bundle.json`, `part-extras.txt` and `flexible` with the names, sockets and cables for BrickCraft.
+A `.brick` file is a zip. This one holds the files of this repository: `parts`, `connectivity`, `collider` and `palettes` for both programs, and `bundle.json`, `part-extras.txt` and `flexible` with the names, sockets and cables for BrickCraft.
 
 ## Boards, robots, motors and sensors
 
