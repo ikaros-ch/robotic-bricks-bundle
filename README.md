@@ -1,8 +1,8 @@
 # Robotic Bricks Bundle
 
-75 custom parts for building micro:bit robots in [BrickCraft](https://github.com/ikaros-ch/brickcraft) and [BrickLink Studio](https://www.bricklink.com/v3/studio/download.page) (Stud.io): ELECFREAKS boards, robots, motors, sensors, cables and a few kit pieces, and the Adafruit CLUE, with palettes of what is in five ELECFREAKS kits.
+152 custom parts for building micro:bit robots in [BrickCraft](https://github.com/ikaros-ch/brickcraft) and [BrickLink Studio](https://www.bricklink.com/v3/studio/download.page) (Stud.io): ELECFREAKS boards, robots, motors, sensors, Octopus modules, cables and a few kit pieces, and the Adafruit CLUE, with palettes of what is in five ELECFREAKS kits.
 
-**[Download robotic-bricks.brick](https://github.com/ikaros-ch/robotic-bricks-bundle/releases/latest/download/robotic-bricks.brick)** (35 MB)
+**[Download robotic-bricks.brick](https://github.com/ikaros-ch/robotic-bricks-bundle/releases/latest/download/robotic-bricks.brick)** (37 MB)
 
 ## Install in BrickCraft
 
@@ -25,15 +25,16 @@ In BrickCraft 5.2.0 and earlier, copy the folders as described for Stud.io. Vers
 4. For the palettes, copy the files in `palettes` into Stud.io's folder for them, on Windows `%LOCALAPPDATA%\Stud.io\Buckets\Folders`.
 5. Open Stud.io and search for a part by its name in the tables below, or choose a palette.
 
-In Stud.io 2.26.11 on Windows, models with these parts open without errors (the Adafruit CLUE and the two RJ11 adapter cables are not tested there yet).
+In Stud.io 2.26.11 on Windows, models with these parts open without errors (the Adafruit CLUE and the two RJ11 adapter cables, and the 69 new Octopus and 8 newer PlanetX modules, are not tested there yet).
 
 ## Palettes
 
-Six palettes to choose from the dropdown above the parts, in BrickCraft and in Stud.io. The kits' parts are in their colours, with how many of each there are.
+Seven palettes to choose from the dropdown above the parts, in BrickCraft and in Stud.io. The kits' parts are in their colours, with how many of each there are.
 
 | Palette | What is in it |
 |---|---|
-| ELECFREAKS Electronics | 57 boards, robots, motors, sensors and cables |
+| ELECFREAKS Electronics | 65 boards, robots, motors, sensors and cables |
+| ELECFREAKS Octopus | 73 Octopus sensors, displays, lights and other modules |
 | ELECFREAKS Nezha 48 in 1 Inventor's Kit | 84 kinds of piece |
 | ELECFREAKS Nezha Inventor's Kit V2 | 86 kinds of piece |
 | ELECFREAKS Nezha Pro Space Science Kit | 80 kinds of piece |
@@ -46,7 +47,7 @@ If you already have a palette with one of these names, BrickCraft shows yours.
 
 In BrickCraft, *Flexible* gets seven cables: RJ11, servo, motor, 3-pin, 4-pin (I2C), RJ11 to 3-pin and RJ11 to 4-pin. *RJ11 to 3-pin* runs from a sensor's RJ11 socket to a 3-pin port. *RJ11 to 4-pin* runs from a sensor's RJ11 socket to a board's four I2C pins (G, 3V, 19, 20), like the cable that comes with ELECFREAKS' AI Lens. Choose one, click the mark on a module, then the mark on the board. The cable has its plugs and bends again when you move a part. The micro:bit and the Adafruit CLUE push into the slot of the Nezha Expansion Board V1, Nezha Pro Breakout Board, Wukong, Cutebot Pro and TPBot, and the OLED display's pins into the I2C header of the Wukong and the Cutebot Pro.
 
-In Stud.io most parts snap together by their pins and holes. Place these by hand, as they have no connection data there: the micro:bit, the Adafruit CLUE, TPBot, the Octopus OLED Display, the cables, maps and stickers, the screws and nut, the screwdriver and the pin puller. The cables are straight and rigid.
+In Stud.io most parts snap together by their pins and holes. Place these by hand, as they have no connection data there: the micro:bit, the Adafruit CLUE, TPBot, the Octopus OLED Display and Water Level Sensor, the 69 new Octopus modules, the cables, maps and stickers, the screws and nut, the screwdriver and the pin puller. The cables are straight and rigid.
 
 ## Lights
 
@@ -58,7 +59,7 @@ The Adafruit CLUE has four: its screen, the two white LEDs beside the light sens
 
 | Bundle | What is in it | Get it |
 |---|---|---|
-| Robotic bricks | 75 parts for micro:bit robots, with their RJ11, 3-pin, I2C, RJ11 to 3-pin, RJ11 to 4-pin, servo and motor cables, their lights, and 6 palettes | [Download](https://github.com/ikaros-ch/robotic-bricks-bundle/releases/latest/download/robotic-bricks.brick) |
+| Robotic bricks | 152 parts for micro:bit robots, with their RJ11, 3-pin, I2C, RJ11 to 3-pin, RJ11 to 4-pin, servo and motor cables, their lights, and 7 palettes | [Download](https://github.com/ikaros-ch/robotic-bricks-bundle/releases/latest/download/robotic-bricks.brick) |
 
 A `.brick` file is a zip. This one holds the files of this repository: `parts`, `connectivity`, `collider` and `palettes` for both programs, and `bundle.json`, `part-extras.txt` and `flexible` with the names, sockets, lights and cables for BrickCraft.
 
@@ -149,6 +150,97 @@ A `.brick` file is a zip. This one holds the files of this repository: `parts`, 
 | Sonar:bit Ultrasonic Sensor | Sonar:bit Ultrasonic Sensor | `octopus-sonar-bit` |
 | Space Map | Space Map | `kit-space-map` |
 | Space Stickers | Space Stickers | `kit-space-stickers` |
+
+## Octopus modules
+
+69 more modules of ELECFREAKS' Octopus series, drawn for BrickCraft from the pictures and size drawings in ELECFREAKS' wiki (the line-following, water level, OLED and Sonar:bit modules are in the table above). Outlines, screw holes and plug sockets follow the drawings; what stands on the board is simplified, and modules that the wiki shows only in a photo are approximate. The 3-pin and 4-pin cables plug into them, except into these nine, which have no such socket: Christmas Tree LED, Color Sensor, MAX6675 Thermocouple, Rainbow LED Strip, Segment Display, Snowflake Buzzer, Solar Power Module, Water Pump and Wind Speed Sensor. Their 3.2 mm screw holes take no LEGO pin.
+
+| Part | Name in Stud.io | File |
+|---|---|---|
+| Octopus 8x16 Matrix | Octopus 8x16 Matrix | `octopus-matrix-8x16` |
+| Octopus Active Buzzer | Octopus Active Buzzer | `octopus-active-buzzer` |
+| Octopus Adjustable Photocell | Octopus Adjustable Photocell | `octopus-adjustable-photocell` |
+| Octopus ADKeypad | Octopus ADKeypad | `octopus-adkeypad` |
+| Octopus BME280 Sensor | Octopus BME280 Sensor | `octopus-bme280` |
+| Octopus Capacitive Soil Sensor | Octopus Capacitive Soil Sensor | `octopus-capacitive-soil` |
+| Octopus Christmas Tree LED | Octopus Christmas Tree LED | `octopus-christmas-tree` |
+| Octopus CO2 Gas Sensor | Octopus CO2 Gas Sensor | `octopus-co2` |
+| Octopus Color Sensor | Octopus Color Sensor | `octopus-color-sensor` |
+| Octopus Crash Sensor | Octopus Crash Sensor | `octopus-crash-sensor` |
+| Octopus DS18B20 Temperature | Octopus DS18B20 Temperature | `octopus-ds18b20` |
+| Octopus Dust Sensor | Octopus Dust Sensor | `octopus-dust-sensor` |
+| Octopus EL Driver | Octopus EL Driver | `octopus-el-driver` |
+| Octopus Fan Motor | Octopus Fan Motor | `octopus-fan-motor` |
+| Octopus Flame Sensor | Octopus Flame Sensor | `octopus-flame` |
+| Octopus Gesture Sensor | Octopus Gesture Sensor | `octopus-gesture-sensor` |
+| Octopus Hunt Sensor | Octopus Hunt Sensor | `octopus-hunt` |
+| Octopus IR Receiver | Octopus IR Receiver | `octopus-ir-receiver` |
+| Octopus Joystick | Octopus Joystick | `octopus-joystick` |
+| Octopus Laser | Octopus Laser | `octopus-laser` |
+| Octopus LED Blue | Octopus LED Blue | `octopus-led-blue` |
+| Octopus LED Green | Octopus LED Green | `octopus-led-green` |
+| Octopus LED Red | Octopus LED Red | `octopus-led-red` |
+| Octopus LED White | Octopus LED White | `octopus-led-white` |
+| Octopus LED Yellow | Octopus LED Yellow | `octopus-led-yellow` |
+| Octopus Light Sensor | Octopus Light Sensor | `octopus-light-sensor` |
+| Octopus Magnetic Switch | Octopus Magnetic Switch | `octopus-magnetic-switch` |
+| Octopus MAX6675 Thermocouple | Octopus MAX6675 Thermocouple | `octopus-max6675` |
+| Octopus MP3 Module | Octopus MP3 Module | `octopus-mp3` |
+| Octopus MQ2 Gas Sensor | Octopus MQ2 Gas Sensor | `octopus-mq2` |
+| Octopus MQ3 Gas Sensor | Octopus MQ3 Gas Sensor | `octopus-mq3` |
+| Octopus MQ5 Gas Sensor | Octopus MQ5 Gas Sensor | `octopus-mq5` |
+| Octopus Noise Sensor | Octopus Noise Sensor | `octopus-noise-sensor` |
+| Octopus Passive Buzzer | Octopus Passive Buzzer | `octopus-passive-buzzer` |
+| Octopus pH Sensor | Octopus pH Sensor | `octopus-ph-sensor` |
+| Octopus Photo Interrupter | Octopus Photo Interrupter | `octopus-photo-interrupter` |
+| Octopus Photocell | Octopus Photocell | `octopus-photocell` |
+| Octopus PIR Sensor | Octopus PIR Sensor | `octopus-pir` |
+| Octopus PM2.5 Sensor | Octopus PM2.5 Sensor | `octopus-pm25` |
+| Octopus Push Button | Octopus Push Button | `octopus-push-button` |
+| Octopus Push Lock Switch | Octopus Push Lock Switch | `octopus-push-lock-switch` |
+| Octopus Rain and Steam Sensor | Octopus Rain and Steam Sensor | `octopus-rain-steam` |
+| Octopus Rainbow LED | Octopus Rainbow LED | `octopus-rainbow-led` |
+| Octopus Rainbow LED Strip | Octopus Rainbow LED Strip | `octopus-led-strip` |
+| Octopus Real-time Clock | Octopus Real-time Clock | `octopus-rtc` |
+| Octopus Relay 3V | Octopus Relay 3V | `octopus-relay-3v` |
+| Octopus Relay 5V | Octopus Relay 5V | `octopus-relay-5v` |
+| Octopus RFID Sensor | Octopus RFID Sensor | `octopus-rfid` |
+| Octopus Rotation Knob | Octopus Rotation Knob | `octopus-rotation-knob` |
+| Octopus Rotation Trimmer | Octopus Rotation Trimmer | `octopus-rotation-trimmer` |
+| Octopus Segment Display | Octopus Segment Display | `octopus-segment-display` |
+| Octopus Slider Potentiometer | Octopus Slider Potentiometer | `octopus-slider-potentiometer` |
+| Octopus Snowflake Buzzer | Octopus Snowflake Buzzer | `octopus-snowflake-buzzer` |
+| Octopus Soil Moisture Sensor | Octopus Soil Moisture Sensor | `octopus-soil-moisture` |
+| Octopus Solar Power Module | Octopus Solar Power Module | `octopus-solar-power` |
+| Octopus Sound Sensor | Octopus Sound Sensor | `octopus-sound` |
+| Octopus Speech Recognition | Octopus Speech Recognition | `octopus-speech-recognition` |
+| Octopus Temperature and Humidity | Octopus Temperature and Humidity | `octopus-temperature-humidity` |
+| Octopus TFT Display | Octopus TFT Display | `octopus-tft-display` |
+| Octopus Tilt Sensor | Octopus Tilt Sensor | `octopus-tilt` |
+| Octopus TMP36 Temperature | Octopus TMP36 Temperature | `octopus-tmp36` |
+| Octopus Touch Pad | Octopus Touch Pad | `octopus-touch-pad` |
+| Octopus UV Sensor | Octopus UV Sensor | `octopus-uv-sensor` |
+| Octopus Vibration Motor | Octopus Vibration Motor | `octopus-vibration-motor` |
+| Octopus Vibration Sensor | Octopus Vibration Sensor | `octopus-vibration-sensor` |
+| Octopus Voltage Divider | Octopus Voltage Divider | `octopus-voltage-divider` |
+| Octopus Water Pump | Octopus Water Pump | `octopus-water-pump` |
+| Octopus Waterproof Temperature | Octopus Waterproof Temperature | `octopus-waterproof-temperature` |
+| Octopus Wind Speed Sensor | Octopus Wind Speed Sensor | `octopus-wind-speed` |
+
+## Newer PlanetX modules
+
+Eight more PlanetX modules, made for BrickCraft the same way. All but the AI Lens Pro sit on the board and ends of the models above. The Air Pump has no picture in the wiki, so its pump is a guess. The AI Lens Pro stands on a tab with three pin holes. The wiki's Smart Brick Motor is the Nezha Pro Smart Motor listed above.
+
+| Part | Name in Stud.io | File |
+|---|---|---|
+| AI Lens Pro | AI Lens Pro | `planetx-ai-lens-pro` |
+| Air Pump | Air Pump | `planetx-air-pump` |
+| CO2 Sensor | CO2 Sensor | `planetx-co2` |
+| DS18B20 Temperature Sensor | DS18B20 Temperature Sensor | `planetx-ds18b20` |
+| LED Module (blue) | LED Module (blue) | `planetx-led-blue` |
+| MQ3 Gas Sensor | MQ3 Gas Sensor | `planetx-mq3` |
+| MQ5 Gas Sensor | MQ5 Gas Sensor | `planetx-mq5` |
+| RTC Clock Module | RTC Clock Module | `planetx-rtc` |
 
 ## Adafruit CLUE
 

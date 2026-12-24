@@ -229,3 +229,35 @@
 1 Octopus OLED Display
 2 15
 4 1
+0 planetx-led-blue.dat
+1 LED Module (blue)
+2 15
+4 1
+0 planetx-co2.dat
+1 CO2 Sensor
+2 15
+4 1
+0 planetx-mq3.dat
+1 MQ3 Gas Sensor
+2 15
+4 1
+0 planetx-mq5.dat
+1 MQ5 Gas Sensor
+2 15
+4 1
+0 planetx-rtc.dat
+1 RTC Clock Module
+2 15
+4 1
+0 planetx-ds18b20.dat
+1 DS18B20 Temperature Sensor
+2 15
+4 1
+0 planetx-air-pump.dat
+1 Air Pump
+2 15
+4 1
+0 planetx-ai-lens-pro.dat
+1 AI Lens Pro
+2 15
+4 1
