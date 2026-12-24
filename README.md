@@ -25,7 +25,7 @@ In BrickCraft 5.2.0 and earlier, copy the folders as described for Stud.io. Vers
 4. For the palettes, copy the files in `palettes` into Stud.io's folder for them, on Windows `%LOCALAPPDATA%\Stud.io\Buckets\Folders`.
 5. Open Stud.io and search for a part by its name in the tables below, or choose a palette.
 
-In Stud.io 2.26.11 on Windows, models with these parts open without errors (the Adafruit CLUE and the two RJ11 adapter cables, and the 69 new Octopus and 8 newer PlanetX modules, are not tested there yet).
+In Stud.io 2.26.11 on Windows, a model with all 153 parts, saved by BrickCraft 6.0.0, opens without errors. Save models for Stud.io with BrickCraft 6.0.0 or newer: older versions write the screws, screw holes, washer and nut into an `.io` in a way that Stud.io can't read, so they have no connections there.
 
 ## Palettes
 
