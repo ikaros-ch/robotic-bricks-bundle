@@ -65,6 +65,8 @@ name 2X3直角梁 = Right-Angle Beam 2×3
 # On the Nezha V1 measured in a model where it sits fully in; on the others the slot's middle, as deep
 # as in ELECFREAKS' photos: up to its ring holes, or over them on the Nezha Pro and TPBot.
 conn microbit = Edge 0 -16 -43.26  0 0 -1  2 -10.8
+# The Adafruit CLUE has the micro:bit's shape and edge, and lies in its part as the micro:bit does.
+conn Adafruit CLUE = Edge 0 -16 -43.26  0 0 -1  2 -10.8
 conn 哪吒扩展板V1 = EdgeSlot 0 -45.78 91.88  0 0 1
 conn me67ba613_2024627_030005 = EdgeSlot 0 -94.4 2.2  0 0 1
 conn wukong~2 = EdgeSlot 0.1 -58.24 24.1  0 -1 0  2
@@ -255,6 +257,12 @@ lamp me67ba613_2024627_030005 = 89  -48.35 -101.5 -49.36  -44.65 -99.8 -45.66  6
 lamp me67ba613_2024627_030005 = 89  -41.6 -101.5 -49.36  -37.9 -99.8 -45.66  60 140 255 40 LED 4
 # OLED display: the whole screen
 lamp OLED = 64  -27.3 -18.1 -11.35  29.8 -15.4 18.35  200 225 255 4 Screen
+# Adafruit CLUE: the 240x240 screen's picture area, the two white LEDs beside the light sensor (one pin
+# switches both), and on the back the NeoPixel and the red LED (green in the 3D model it was made from)
+lamp Adafruit CLUE = 0  -28.5 -21.5 -22  30.2 -21.37 36.7  200 225 255 4 Screen
+lamp Adafruit CLUE = 18  -21.2 -20.7 43.7  19.7 -20.4 48  255 255 255 40 White LEDs
+lamp Adafruit CLUE = 72  -3.7 -11.2 16.5  4.1 -11.1 24.3  255 255 255 40 NeoPixel
+lamp Adafruit CLUE = 4  -15.1 -13.2 32.9  -12.2 -12.1 35.1  255 40 30 40 Red LED
 # Displays, dot by dot
 # micro:bit, logo at the top: the same x and y as led.plot(x, y)
 lamp microbit = 4  -21.49 -19.1 13.47  -18.51 -17.65 18.8  255 50 40 20 x0 y0

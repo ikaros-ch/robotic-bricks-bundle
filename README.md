@@ -1,8 +1,8 @@
 # Robotic Bricks Bundle
 
-72 custom parts for building micro:bit robots in [BrickCraft](https://github.com/ikaros-ch/brickcraft) and [BrickLink Studio](https://www.bricklink.com/v3/studio/download.page) (Stud.io): ELECFREAKS boards, robots, motors, sensors, cables and a few kit pieces, with palettes of what is in four ELECFREAKS kits.
+75 custom parts for building micro:bit robots in [BrickCraft](https://github.com/ikaros-ch/brickcraft) and [BrickLink Studio](https://www.bricklink.com/v3/studio/download.page) (Stud.io): ELECFREAKS boards, robots, motors, sensors, cables and a few kit pieces, and the Adafruit CLUE, with palettes of what is in four ELECFREAKS kits.
 
-**[Download robotic-bricks.brick](https://github.com/ikaros-ch/robotic-bricks-bundle/releases/latest/download/robotic-bricks.brick)** (34 MB)
+**[Download robotic-bricks.brick](https://github.com/ikaros-ch/robotic-bricks-bundle/releases/latest/download/robotic-bricks.brick)** (35 MB)
 
 ## Install in BrickCraft
 
@@ -25,7 +25,7 @@ In BrickCraft 5.2.0 and earlier, copy the folders as described for Stud.io. Vers
 4. For the palettes, copy the files in `palettes` into Stud.io's folder for them, on Windows `%LOCALAPPDATA%\Stud.io\Buckets\Folders`.
 5. Open Stud.io and search for a part by its name in the tables below, or choose a palette.
 
-In Stud.io 2.26.11 on Windows, models with these parts open without errors.
+In Stud.io 2.26.11 on Windows, models with these parts open without errors (the Adafruit CLUE and the two RJ11 adapter cables are not tested there yet).
 
 ## Palettes
 
@@ -33,7 +33,7 @@ Five palettes to choose from the dropdown above the parts, in BrickCraft and in 
 
 | Palette | What is in it |
 |---|---|
-| ELECFREAKS Electronics | 55 boards, robots, motors, sensors and cables |
+| ELECFREAKS Electronics | 57 boards, robots, motors, sensors and cables |
 | ELECFREAKS Nezha 48 in 1 Inventor's Kit | 84 kinds of piece |
 | ELECFREAKS Nezha Inventor's Kit V2 | 86 kinds of piece |
 | ELECFREAKS Nezha Pro Space Science Kit | 80 kinds of piece |
@@ -43,19 +43,21 @@ If you already have a palette with one of these names, BrickCraft shows yours.
 
 ## Cables and sockets
 
-In BrickCraft, *Flexible* gets five cables: RJ11, servo, motor, 3-pin and 4-pin (I2C). Choose one, click the dot on a module, then the dot on the board. The cable has its plugs and bends again when you move a part. The micro:bit pushes into the slot of the Nezha Expansion Board V1, Nezha Pro Breakout Board, Wukong, Cutebot Pro and TPBot, and the OLED display's pins into the I2C header of the Wukong and the Cutebot Pro.
+In BrickCraft, *Flexible* gets seven cables: RJ11, servo, motor, 3-pin, 4-pin (I2C), RJ11 to 3-pin and RJ11 to 4-pin. *RJ11 to 3-pin* runs from a sensor's RJ11 socket to a 3-pin port. *RJ11 to 4-pin* runs from a sensor's RJ11 socket to a board's four I2C pins (G, 3V, 19, 20), like the cable that comes with ELECFREAKS' AI Lens. Choose one, click the mark on a module, then the mark on the board. The cable has its plugs and bends again when you move a part. The micro:bit and the Adafruit CLUE push into the slot of the Nezha Expansion Board V1, Nezha Pro Breakout Board, Wukong, Cutebot Pro and TPBot, and the OLED display's pins into the I2C header of the Wukong and the Cutebot Pro.
 
-In Stud.io most parts snap together by their pins and holes. Place these by hand, as they have no connection data there: TPBot, the Octopus OLED Display, the cables, maps and stickers, the screws and nut, the screwdriver and the pin puller. The cables are straight and rigid.
+In Stud.io most parts snap together by their pins and holes. Place these by hand, as they have no connection data there: the micro:bit, the Adafruit CLUE, TPBot, the Octopus OLED Display, the cables, maps and stickers, the screws and nut, the screwdriver and the pin puller. The cables are straight and rigid.
 
 ## Lights
 
 In BrickCraft, the lights of the Nezha V1, Nezha Pro and Wukong boards, the LED modules, the LED ring and the OLED screen can be switched one by one: select the part and tick them under *Lights* at the side, each in its own colour and brightness. The LEDs of the BBC micro:bit, the 4-Digit 7-Segment Display and the 8×16 LED Matrix are shown as a picture there: choose a colour and draw on it.
 
+The Adafruit CLUE has four: its screen, the two white LEDs beside the light sensor (one switch for both, as on the board), and on its back the NeoPixel and the red LED.
+
 ## My bundles
 
 | Bundle | What is in it | Get it |
 |---|---|---|
-| Robotic bricks | 72 parts for micro:bit robots, with their RJ11, 3-pin, I2C, servo and motor cables, their lights, and 5 palettes | [Download](https://github.com/ikaros-ch/robotic-bricks-bundle/releases/latest/download/robotic-bricks.brick) |
+| Robotic bricks | 75 parts for micro:bit robots, with their RJ11, 3-pin, I2C, RJ11 to 3-pin, RJ11 to 4-pin, servo and motor cables, their lights, and 5 palettes | [Download](https://github.com/ikaros-ch/robotic-bricks-bundle/releases/latest/download/robotic-bricks.brick) |
 
 A `.brick` file is a zip. This one holds the files of this repository: `parts`, `connectivity`, `collider` and `palettes` for both programs, and `bundle.json`, `part-extras.txt` and `flexible` with the names, sockets, lights and cables for BrickCraft.
 
@@ -119,7 +121,7 @@ A `.brick` file is a zip. This one holds the files of this repository: `parts`, 
 
 ## Added for BrickCraft
 
-21 parts made with BrickCraft. The servos, the DC motor and Cutebot Pro with Ports are changed copies of models from the table above.
+23 parts made with BrickCraft. The servos, the DC motor and Cutebot Pro with Ports are changed copies of models from the table above.
 
 | Part | Name in Stud.io | File |
 |---|---|---|
@@ -139,12 +141,30 @@ A `.brick` file is a zip. This one holds the files of this repository: `parts`, 
 | Pin Puller | Pin Puller | `kit-pin-puller` |
 | RJ11 Cable | RJ11 Cable | `bc-flex-rj11-cable` |
 | RJ11 Cable 40 cm | RJ11 Cable 40 cm | `bc-flex-rj11-cable-400` |
+| RJ11 to 3-Pin Cable | RJ11 to 3-Pin Cable | `bc-flex-gvs-rj11-cable` |
+| RJ11 to 4-Pin Cable | RJ11 to 4-Pin Cable | `bc-flex-i2c-rj11-cable` |
 | Screw M4 x 16 Countersunk Cross Head | Screw M4 x 16 Countersunk Cross Head | `kit-screw` |
 | Servo Cable | Servo Cable | `bc-flex-servo-cable` |
 | Sonar:bit Ultrasonic Sensor | Sonar:bit Ultrasonic Sensor | `octopus-sonar-bit` |
 | Space Map | Space Map | `kit-space-map` |
 | Space Stickers | Space Stickers | `kit-space-stickers` |
 
+## Adafruit CLUE
+
+A board with the micro:bit's shape and edge connector, and a colour screen.
+
+| Part | Name in Stud.io | File |
+|---|---|---|
+| Adafruit CLUE | Adafruit CLUE | `adafruit-clue` |
+
+This part is made from the 3D model ["Adafruit CLUE Board"](https://sketchfab.com/3d-models/adafruit-clue-board-0095d182e5ea4040a32f4887ea4798ba) by [TrevAllCaps (@trevBeat)](https://sketchfab.com/trevBeat) on Sketchfab, licensed under [Creative Commons Attribution 4.0 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+Changes made to it: turned into an LDraw part (scaled, turned and moved), with LDraw's colours, the print on the board as two pictures, the status LED red as on the real board (it was green), and collision boxes, lights and the edge connector added.
+
+The licence is for this part only. If you share the part, keep these credits with it; they are also at the top of its file.
+
 ## Credits
 
-The product models and designs belong to [ELECFREAKS](https://www.elecfreaks.com). This is a fan-made bundle: it isn't made or endorsed by ELECFREAKS, the LEGO Group, BrickLink or the Micro:bit Educational Foundation.
+The ELECFREAKS product models and designs belong to [ELECFREAKS](https://www.elecfreaks.com). The [CLUE](https://www.adafruit.com/product/4500) is designed by Limor Fried/Ladyada for [Adafruit Industries](https://www.adafruit.com), and its [board design](https://github.com/adafruit/Adafruit-CLUE-PCB) is published under Creative Commons Attribution/Share-Alike; the 3D model of it is by [TrevAllCaps](https://sketchfab.com/trevBeat) (CC BY 4.0, [see above](#adafruit-clue)).
+
+This is a fan-made bundle: it isn't made or endorsed by ELECFREAKS, Adafruit, TrevAllCaps, the LEGO Group, BrickLink or the Micro:bit Educational Foundation.

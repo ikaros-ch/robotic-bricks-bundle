@@ -61,6 +61,14 @@
 1 4-Pin I2C Cable
 2 0
 4 1
+0 bc-flex-gvs-rj11-cable.dat
+1 RJ11 to 3-Pin Cable
+2 0
+4 1
+0 bc-flex-i2c-rj11-cable.dat
+1 RJ11 to 4-Pin Cable
+2 0
+4 1
 0 mbbb97f15_2022429_102206.dat
 1 4-Channel Line-Tracking Sensor
 2 15

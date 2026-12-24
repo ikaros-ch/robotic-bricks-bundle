@@ -1,0 +1,33 @@
+{
+  "name": "RJ11 to 3-pin cable",
+  "hint": "Click an RJ11 socket (dot) on a sensor, then a 3-pin port (dot) on a board.",
+  "wrong": "This cable runs from an RJ11 socket to a 3-pin port",
+  "also": [
+    "rj11 to 3-pin",
+    "rj11 to 3-pin cable"
+  ],
+  "el": {
+    "name": "Καλώδιο RJ11 σε 3 ακίδες",
+    "hint": "Κάνε κλικ σε μια υποδοχή RJ11 (τελεία) σε αισθητήρα και μετά σε μια θύρα 3 ακίδων (τελεία) σε πλακέτα."
+  },
+  "start": {
+    "sockets": [
+      "Rj11"
+    ],
+    "plug": "rj11-plug.dat",
+    "sticks_out": 8
+  },
+  "end": {
+    "sockets": [
+      "ThreePin",
+      "ServoPort"
+    ],
+    "plug": "dupont3-plug.dat",
+    "sticks_out": 37
+  },
+  "wires": [
+    0
+  ],
+  "thickness": 6,
+  "flat": 2
+}
