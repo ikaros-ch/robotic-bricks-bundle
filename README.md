@@ -1,6 +1,6 @@
 # Robotic Bricks Bundle
 
-152 custom parts for building micro:bit robots in [BrickCraft](https://github.com/ikaros-ch/brickcraft) and [BrickLink Studio](https://www.bricklink.com/v3/studio/download.page) (Stud.io): ELECFREAKS boards, robots, motors, sensors, Octopus modules, cables and a few kit pieces, and the Adafruit CLUE, with palettes of what is in five ELECFREAKS kits.
+153 custom parts for building micro:bit robots in [BrickCraft](https://github.com/ikaros-ch/brickcraft) and [BrickLink Studio](https://www.bricklink.com/v3/studio/download.page) (Stud.io): ELECFREAKS boards, robots, motors, sensors, Octopus modules, cables and a few kit pieces, and the Adafruit CLUE, with palettes of what is in five ELECFREAKS kits.
 
 **[Download robotic-bricks.brick](https://github.com/ikaros-ch/robotic-bricks-bundle/releases/latest/download/robotic-bricks.brick)** (37 MB)
 
@@ -33,8 +33,8 @@ Seven palettes to choose from the dropdown above the parts, in BrickCraft and in
 
 | Palette | What is in it |
 |---|---|
-| ELECFREAKS Electronics | 65 boards, robots, motors, sensors and cables |
-| ELECFREAKS Octopus | 73 Octopus sensors, displays, lights and other modules |
+| ELECFREAKS Electronics | 67 boards, robots, motors, sensors, cables, and the M3 screw and washer |
+| ELECFREAKS Octopus | 75: the Octopus sensors, displays, lights and other modules, and the M3 screw and washer |
 | ELECFREAKS Nezha 48 in 1 Inventor's Kit | 84 kinds of piece |
 | ELECFREAKS Nezha Inventor's Kit V2 | 86 kinds of piece |
 | ELECFREAKS Nezha Pro Space Science Kit | 80 kinds of piece |
@@ -47,7 +47,9 @@ If you already have a palette with one of these names, BrickCraft shows yours.
 
 In BrickCraft, *Flexible* gets seven cables: RJ11, servo, motor, 3-pin, 4-pin (I2C), RJ11 to 3-pin and RJ11 to 4-pin. *RJ11 to 3-pin* runs from a sensor's RJ11 socket to a 3-pin port. *RJ11 to 4-pin* runs from a sensor's RJ11 socket to a board's four I2C pins (G, 3V, 19, 20), like the cable that comes with ELECFREAKS' AI Lens. Choose one, click the mark on a module, then the mark on the board. The cable has its plugs and bends again when you move a part. The micro:bit and the Adafruit CLUE push into the slot of the Nezha Expansion Board V1, Nezha Pro Breakout Board, Wukong, Cutebot Pro and TPBot, and the OLED display's pins into the I2C header of the Wukong and the Cutebot Pro.
 
-In Stud.io most parts snap together by their pins and holes. Place these by hand, as they have no connection data there: the micro:bit, the Adafruit CLUE, TPBot, the Octopus OLED Display and Water Level Sensor, the 69 new Octopus modules, the cables, maps and stickers, the screws and nut, the screwdriver and the pin puller. The cables are straight and rigid.
+A screw's shaft is a bar and every screw hole a clip, so the M3×10 and M4 screws snap into the screw holes of the modules, into the washer and the nut, and into LEGO pin holes. On parts that have pin holes too (the RJ11 sensors, Cutebot Pro, TPBot and the Nezha Pro Breakout Board), the screw holes work in BrickCraft only. Clips and bars have no size there, so a screw also snaps into a hole that is too small for the real one.
+
+In Stud.io most parts snap together by their pins, holes, clips and bars (screw snapping is not tested there). Place these by hand, as they have no connection data there: the micro:bit, the Adafruit CLUE, TPBot, the Octopus Christmas Tree LED, EL Driver, OLED Display, Rainbow LED Strip, RFID Sensor, Snowflake Buzzer, Water Pump and Wind Speed Sensor, the cables, maps and stickers, the screwdriver and the pin puller. The cables are straight and rigid.
 
 ## Lights
 
@@ -59,7 +61,7 @@ The Adafruit CLUE has four: its screen, the two white LEDs beside the light sens
 
 | Bundle | What is in it | Get it |
 |---|---|---|
-| Robotic bricks | 152 parts for micro:bit robots, with their RJ11, 3-pin, I2C, RJ11 to 3-pin, RJ11 to 4-pin, servo and motor cables, their lights, and 7 palettes | [Download](https://github.com/ikaros-ch/robotic-bricks-bundle/releases/latest/download/robotic-bricks.brick) |
+| Robotic bricks | 153 parts for micro:bit robots, with their RJ11, 3-pin, I2C, RJ11 to 3-pin, RJ11 to 4-pin, servo and motor cables, their lights, and 7 palettes | [Download](https://github.com/ikaros-ch/robotic-bricks-bundle/releases/latest/download/robotic-bricks.brick) |
 
 A `.brick` file is a zip. This one holds the files of this repository: `parts`, `connectivity`, `collider` and `palettes` for both programs, and `bundle.json`, `part-extras.txt` and `flexible` with the names, sockets, lights and cables for BrickCraft.
 
@@ -123,7 +125,7 @@ A `.brick` file is a zip. This one holds the files of this repository: `parts`, 
 
 ## Added for BrickCraft
 
-23 parts made with BrickCraft. The servos, the DC motor and Cutebot Pro with Ports are changed copies of models from the table above.
+24 parts made with BrickCraft. The servos, the DC motor and Cutebot Pro with Ports are changed copies of models from the table above.
 
 | Part | Name in Stud.io | File |
 |---|---|---|
@@ -150,10 +152,11 @@ A `.brick` file is a zip. This one holds the files of this repository: `parts`, 
 | Sonar:bit Ultrasonic Sensor | Sonar:bit Ultrasonic Sensor | `octopus-sonar-bit` |
 | Space Map | Space Map | `kit-space-map` |
 | Space Stickers | Space Stickers | `kit-space-stickers` |
+| Washer M3 | Washer M3 | `kit-washer` |
 
 ## Octopus modules
 
-69 more modules of ELECFREAKS' Octopus series, drawn for BrickCraft from the pictures and size drawings in ELECFREAKS' wiki (the line-following, water level, OLED and Sonar:bit modules are in the table above). Outlines, screw holes and plug sockets follow the drawings; what stands on the board is simplified, and modules that the wiki shows only in a photo are approximate. The 3-pin and 4-pin cables plug into them, except into these nine, which have no such socket: Christmas Tree LED, Color Sensor, MAX6675 Thermocouple, Rainbow LED Strip, Segment Display, Snowflake Buzzer, Solar Power Module, Water Pump and Wind Speed Sensor. Their 3.2 mm screw holes take no LEGO pin.
+69 more modules of ELECFREAKS' Octopus series, drawn for BrickCraft from the pictures and size drawings in ELECFREAKS' wiki (the line-following, water level, OLED and Sonar:bit modules are in the table above). Outlines, screw holes and plug sockets follow the drawings; what stands on the board is simplified, and modules that the wiki shows only in a photo are approximate. The 3-pin and 4-pin cables plug into them, except into these nine, which have no such socket: Christmas Tree LED, Color Sensor, MAX6675 Thermocouple, Rainbow LED Strip, Segment Display, Snowflake Buzzer, Solar Power Module, Water Pump and Wind Speed Sensor. Their 3.2 mm screw holes take no LEGO pin: an M3×10 screw goes through a washer, a LEGO beam and the module, as ELECFREAKS mounts them.
 
 | Part | Name in Stud.io | File |
 |---|---|---|
