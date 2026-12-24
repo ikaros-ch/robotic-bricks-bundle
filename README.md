@@ -1,6 +1,6 @@
 # Robotic Bricks Bundle
 
-75 custom parts for building micro:bit robots in [BrickCraft](https://github.com/ikaros-ch/brickcraft) and [BrickLink Studio](https://www.bricklink.com/v3/studio/download.page) (Stud.io): ELECFREAKS boards, robots, motors, sensors, cables and a few kit pieces, and the Adafruit CLUE, with palettes of what is in four ELECFREAKS kits.
+75 custom parts for building micro:bit robots in [BrickCraft](https://github.com/ikaros-ch/brickcraft) and [BrickLink Studio](https://www.bricklink.com/v3/studio/download.page) (Stud.io): ELECFREAKS boards, robots, motors, sensors, cables and a few kit pieces, and the Adafruit CLUE, with palettes of what is in five ELECFREAKS kits.
 
 **[Download robotic-bricks.brick](https://github.com/ikaros-ch/robotic-bricks-bundle/releases/latest/download/robotic-bricks.brick)** (35 MB)
 
@@ -29,7 +29,7 @@ In Stud.io 2.26.11 on Windows, models with these parts open without errors (the 
 
 ## Palettes
 
-Five palettes to choose from the dropdown above the parts, in BrickCraft and in Stud.io. The kits' parts are in their colours, with how many of each there are.
+Six palettes to choose from the dropdown above the parts, in BrickCraft and in Stud.io. The kits' parts are in their colours, with how many of each there are.
 
 | Palette | What is in it |
 |---|---|
@@ -37,6 +37,7 @@ Five palettes to choose from the dropdown above the parts, in BrickCraft and in 
 | ELECFREAKS Nezha 48 in 1 Inventor's Kit | 84 kinds of piece |
 | ELECFREAKS Nezha Inventor's Kit V2 | 86 kinds of piece |
 | ELECFREAKS Nezha Pro Space Science Kit | 80 kinds of piece |
+| ELECFREAKS TPBot Science and Technology Pack | 34 kinds of piece |
 | ELECFREAKS Wukong 32 in 1 Wonder Building Kit | 84 kinds of piece |
 
 If you already have a palette with one of these names, BrickCraft shows yours.
@@ -57,7 +58,7 @@ The Adafruit CLUE has four: its screen, the two white LEDs beside the light sens
 
 | Bundle | What is in it | Get it |
 |---|---|---|
-| Robotic bricks | 75 parts for micro:bit robots, with their RJ11, 3-pin, I2C, RJ11 to 3-pin, RJ11 to 4-pin, servo and motor cables, their lights, and 5 palettes | [Download](https://github.com/ikaros-ch/robotic-bricks-bundle/releases/latest/download/robotic-bricks.brick) |
+| Robotic bricks | 75 parts for micro:bit robots, with their RJ11, 3-pin, I2C, RJ11 to 3-pin, RJ11 to 4-pin, servo and motor cables, their lights, and 6 palettes | [Download](https://github.com/ikaros-ch/robotic-bricks-bundle/releases/latest/download/robotic-bricks.brick) |
 
 A `.brick` file is a zip. This one holds the files of this repository: `parts`, `connectivity`, `collider` and `palettes` for both programs, and `bundle.json`, `part-extras.txt` and `flexible` with the names, sockets, lights and cables for BrickCraft.
 
