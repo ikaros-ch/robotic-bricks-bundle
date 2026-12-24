@@ -6,7 +6,7 @@
 
 ## Install in BrickCraft
 
-This needs BrickCraft 5.4.0 or later. If yours is older, use *Help > Check for Updates* first, or download it from [BrickCraft's releases](https://github.com/ikaros-ch/brickcraft/releases).
+This needs BrickCraft 6.0.0 or later. If yours is older, use *Help > Check for Updates* first, or download it from [BrickCraft's releases](https://github.com/ikaros-ch/brickcraft/releases).
 
 1. Download `robotic-bricks.brick` and double-click it, or drop it on BrickCraft's window. You can also install it from the list in *File > Import > Bundles of parts (.brick)…*.
 2. The parts are in the palette under *Custom*, the cables in *Flexible*, and the [palettes](#palettes) in the dropdown above the parts.
