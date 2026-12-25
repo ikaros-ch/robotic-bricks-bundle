@@ -29,19 +29,21 @@ In Stud.io 2.26.11 on Windows, a model with all 153 parts, saved by BrickCraft 6
 
 ## Palettes
 
-Seven palettes to choose from the dropdown above the parts, in BrickCraft and in Stud.io. The kits' parts are in their colours, with how many of each there are.
+Nine palettes to choose from the dropdown above the parts, in BrickCraft and in Stud.io. The kits' parts are in their colours, with how many of each there are.
 
 | Palette | What is in it |
 |---|---|
-| ELECFREAKS Electronics | 67 boards, robots, motors, sensors, cables, and the M3 screw and washer |
-| ELECFREAKS Octopus | 75: the Octopus sensors, displays, lights and other modules, and the M3 screw and washer |
+| PlanetX Sensors | 44 sensors, cameras, buttons, lights, displays and other modules, with their RJ11 cables and the M3 screw and washer |
+| Octopus Sensors | 73 sensors, buttons, lights, displays and other modules, with their 3-pin and 4-pin cables and the M3 screw and washer |
+| ELECFREAKS Boards | Nezha V1, Nezha Pro (V2) and Wukong, the robots Cutebot Pro and TPBot, and the motors, servos and cables that go with them |
+| Microcontrollers | BBC micro:bit and Adafruit CLUE |
 | ELECFREAKS Nezha 48 in 1 Inventor's Kit | 84 kinds of piece |
 | ELECFREAKS Nezha Inventor's Kit V2 | 86 kinds of piece |
 | ELECFREAKS Nezha Pro Space Science Kit | 80 kinds of piece |
 | ELECFREAKS TPBot Science and Technology Pack | 34 kinds of piece |
 | ELECFREAKS Wukong 32 in 1 Wonder Building Kit | 84 kinds of piece |
 
-If you already have a palette with one of these names, BrickCraft shows yours.
+If you already have a palette with one of these names, BrickCraft shows yours. Until version 1.5.2 the first four were two: *ELECFREAKS Electronics* and *ELECFREAKS Octopus*.
 
 ## Cables and sockets
 
@@ -61,7 +63,7 @@ The Adafruit CLUE has four: its screen, the two white LEDs beside the light sens
 
 | Bundle | What is in it | Get it |
 |---|---|---|
-| Robotic bricks | 153 parts for micro:bit robots, with their RJ11, 3-pin, I2C, RJ11 to 3-pin, RJ11 to 4-pin, servo and motor cables, their lights, and 7 palettes | [Download](https://github.com/ikaros-ch/robotic-bricks-bundle/releases/latest/download/robotic-bricks.brick) |
+| Robotic bricks | 153 parts for micro:bit robots, with their RJ11, 3-pin, I2C, RJ11 to 3-pin, RJ11 to 4-pin, servo and motor cables, their lights, and 9 palettes | [Download](https://github.com/ikaros-ch/robotic-bricks-bundle/releases/latest/download/robotic-bricks.brick) |
 
 A `.brick` file is a zip. This one holds the files of this repository: `parts`, `connectivity`, `collider` and `palettes` for both programs, and `bundle.json`, `part-extras.txt` and `flexible` with the names, sockets, lights and cables for BrickCraft.
 

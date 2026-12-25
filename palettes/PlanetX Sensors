@@ -1,0 +1,150 @@
+~ PlanetX Sensors
+15
+-1
+0 mbbb97f15_2022429_102206.dat
+1 4-Channel Line-Tracking Sensor
+2 15
+0 bme280.dat
+1 BME280 Environment Sensor
+2 15
+0 planetx-co2.dat
+1 CO2 Sensor
+2 15
+0 m74022ba7_202559_030054.dat
+1 Colour Sensor
+2 15
+0 mab683cca_20211019_075848.dat
+1 Crash Sensor
+2 15
+0 mab683cca_20211019_090316.dat
+1 DHT11 Temperature and Humidity Sensor
+2 15
+0 planetx-ds18b20.dat
+1 DS18B20 Temperature Sensor
+2 15
+0 mbbb97f15_2022119_065438.dat
+1 Dust Sensor
+2 15
+0 mab683cca_20211021_064122.dat
+1 Gesture Sensor
+2 15
+0 mab683cca_20211019_083559.dat
+1 Light Sensor
+2 15
+0 mab683cca_20211019_080303.dat
+1 Line-Tracking Sensor
+2 15
+0 m74022ba7_202559_021937.dat
+1 MQ2 Gas Sensor
+2 15
+0 planetx-mq3.dat
+1 MQ3 Gas Sensor
+2 15
+0 planetx-mq5.dat
+1 MQ5 Gas Sensor
+2 15
+0 mab683cca_20211019_083344.dat
+1 Noise Sensor
+2 15
+0 mab683cca_20211019_082829.dat
+1 PIR Motion Sensor
+2 15
+0 mdf390ccd_20221121_021140.dat
+1 PM2.5 Sensor
+2 15
+0 mab683cca_20211019_083750.dat
+1 Soil Moisture Sensor
+2 15
+0 mab683cca_20211019_074636.dat
+1 Ultrasonic Sensor
+2 15
+0 m74022ba7_20231228_120224.dat
+1 Ultrasonic Sensor (no RJ11)
+2 15
+0 mbbb97f15_20221025_054703.dat
+1 UV Sensor
+2 15
+0 mab683cca_20211019_084558.dat
+1 Water Level Sensor
+2 15
+0 mbbb97f15_2022421_065204.dat
+1 AI Camera
+2 15
+0 planetx-ai-lens-pro.dat
+1 AI Lens Pro
+2 15
+0 mbbb97f15_20221112_042924.dat
+1 RFID Module
+2 15
+0 mbbb97f15_2022922_044957.dat
+1 Voice Recognition Module
+2 15
+0 mab683cca_20211019_085740.dat
+1 Button Module
+2 15
+0 mab683cca_20211019_060723.dat
+1 Potentiometer
+2 15
+0 m74022ba7_20241219_061457.dat
+1 PS2 Receiver
+2 15
+0 planetx-led-blue.dat
+1 LED Module (blue)
+2 15
+0 mab683cca_20211019_080822.dat
+1 LED Module (green)
+2 15
+0 mab683cca_20211019_094708.dat
+1 LED Module (red)
+2 15
+0 mab683cca_20211019_073750.dat
+1 LED Module (yellow)
+2 15
+0 mab683cca_20211019_081911.dat
+1 LED Ring
+2 15
+0 mbbb97f15_2022929_103139.dat
+1 Laser Module
+2 15
+0 mbbb97f15_2022721_045623.dat
+1 4-Digit 7-Segment Display
+2 15
+0 mab683cca_20211019_090036.dat
+1 OLED Display
+2 15
+0 mbbb97f15_2022929_111254.dat
+1 8×16 LED Matrix
+2 15
+0 mbbb97f15_2022929_103734.dat
+1 MP3 Module
+2 15
+0 mab683cca_20211019_091024.dat
+1 Fan Module
+2 15
+0 planetx-air-pump.dat
+1 Air Pump
+2 15
+0 m74022ba7_20241219_062602.dat
+1 Electromagnet
+2 15
+0 planetx-rtc.dat
+1 RTC Clock Module
+2 15
+0 m74022ba7_202559_113240.dat
+1 Wi-Fi Module
+2 15
+0 bc-flex-rj11-cable.dat
+1 RJ11 Cable
+2 0
+0 bc-flex-gvs-rj11-cable.dat
+1 RJ11 to 3-Pin Cable
+2 0
+0 bc-flex-i2c-rj11-cable.dat
+1 RJ11 to 4-Pin Cable
+2 0
+0 m74022ba7_20231225_063515.dat
+1 M3×10 Screw
+2 15
+0 kit-washer.dat
+1 Washer M3
+2 71

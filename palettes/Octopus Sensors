@@ -1,0 +1,234 @@
+~ Octopus Sensors
+15
+-1
+0 octopus-bme280.dat
+1 BME280 Sensor
+2 15
+0 octopus-capacitive-soil.dat
+1 Capacitive Soil Sensor
+2 15
+0 octopus-co2.dat
+1 CO2 Gas Sensor
+2 15
+0 octopus-color-sensor.dat
+1 Color Sensor
+2 15
+0 octopus-crash-sensor.dat
+1 Crash Sensor
+2 15
+0 octopus-ds18b20.dat
+1 DS18B20 Temperature
+2 15
+0 octopus-dust-sensor.dat
+1 Dust Sensor
+2 15
+0 octopus-flame.dat
+1 Flame Sensor
+2 15
+0 octopus-gesture-sensor.dat
+1 Gesture Sensor
+2 15
+0 octopus-hunt.dat
+1 Hunt Sensor
+2 15
+0 octopus-ir-receiver.dat
+1 IR Receiver
+2 15
+0 octopus-light-sensor.dat
+1 Light Sensor
+2 15
+0 octopus-line-sensor.dat
+1 Line-Following Sensor
+2 15
+0 octopus-magnetic-switch.dat
+1 Magnetic Switch
+2 15
+0 octopus-max6675.dat
+1 MAX6675 Thermocouple
+2 15
+0 octopus-mq2.dat
+1 MQ2 Gas Sensor
+2 15
+0 octopus-mq3.dat
+1 MQ3 Gas Sensor
+2 15
+0 octopus-mq5.dat
+1 MQ5 Gas Sensor
+2 15
+0 octopus-noise-sensor.dat
+1 Noise Sensor
+2 15
+0 octopus-ph-sensor.dat
+1 pH Sensor
+2 15
+0 octopus-photo-interrupter.dat
+1 Photo Interrupter
+2 15
+0 octopus-photocell.dat
+1 Photocell
+2 15
+0 octopus-adjustable-photocell.dat
+1 Adjustable Photocell
+2 15
+0 octopus-pir.dat
+1 PIR Sensor
+2 15
+0 octopus-pm25.dat
+1 PM2.5 Sensor
+2 15
+0 octopus-rain-steam.dat
+1 Rain and Steam Sensor
+2 15
+0 octopus-soil-moisture.dat
+1 Soil Moisture Sensor
+2 15
+0 octopus-sound.dat
+1 Sound Sensor
+2 15
+0 octopus-temperature-humidity.dat
+1 Temperature and Humidity
+2 15
+0 octopus-tilt.dat
+1 Tilt Sensor
+2 15
+0 octopus-tmp36.dat
+1 TMP36 Temperature
+2 15
+0 octopus-uv-sensor.dat
+1 UV Sensor
+2 15
+0 octopus-vibration-sensor.dat
+1 Vibration Sensor
+2 15
+0 octopus-voltage-divider.dat
+1 Voltage Divider
+2 15
+0 octopus-water-sensor.dat
+1 Water Level Sensor
+2 15
+0 octopus-waterproof-temperature.dat
+1 Waterproof Temperature
+2 15
+0 octopus-wind-speed.dat
+1 Wind Speed Sensor
+2 15
+0 octopus-sonar-bit.dat
+1 Sonar:bit Ultrasonic Sensor
+2 15
+0 octopus-rfid.dat
+1 RFID Sensor
+2 15
+0 octopus-speech-recognition.dat
+1 Speech Recognition
+2 15
+0 octopus-adkeypad.dat
+1 ADKeypad
+2 15
+0 octopus-joystick.dat
+1 Joystick
+2 15
+0 octopus-push-button.dat
+1 Push Button
+2 15
+0 octopus-push-lock-switch.dat
+1 Push Lock Switch
+2 15
+0 octopus-rotation-knob.dat
+1 Rotation Knob
+2 15
+0 octopus-rotation-trimmer.dat
+1 Rotation Trimmer
+2 15
+0 octopus-slider-potentiometer.dat
+1 Slider Potentiometer
+2 15
+0 octopus-touch-pad.dat
+1 Touch Pad
+2 15
+0 octopus-led-blue.dat
+1 LED Blue
+2 15
+0 octopus-led-green.dat
+1 LED Green
+2 15
+0 octopus-led-red.dat
+1 LED Red
+2 15
+0 octopus-led-white.dat
+1 LED White
+2 15
+0 octopus-led-yellow.dat
+1 LED Yellow
+2 15
+0 octopus-rainbow-led.dat
+1 Rainbow LED
+2 15
+0 octopus-led-strip.dat
+1 Rainbow LED Strip
+2 15
+0 octopus-christmas-tree.dat
+1 Christmas Tree LED
+2 15
+0 octopus-el-driver.dat
+1 EL Driver
+2 15
+0 octopus-laser.dat
+1 Laser
+2 15
+0 octopus-matrix-8x16.dat
+1 8x16 Matrix
+2 15
+0 octopus-oled.dat
+1 OLED Display
+2 15
+0 octopus-segment-display.dat
+1 Segment Display
+2 15
+0 octopus-tft-display.dat
+1 TFT Display
+2 15
+0 octopus-active-buzzer.dat
+1 Active Buzzer
+2 15
+0 octopus-passive-buzzer.dat
+1 Passive Buzzer
+2 15
+0 octopus-snowflake-buzzer.dat
+1 Snowflake Buzzer
+2 15
+0 octopus-mp3.dat
+1 MP3 Module
+2 15
+0 octopus-fan-motor.dat
+1 Fan Motor
+2 15
+0 octopus-vibration-motor.dat
+1 Vibration Motor
+2 15
+0 octopus-water-pump.dat
+1 Water Pump
+2 15
+0 octopus-rtc.dat
+1 Real-time Clock
+2 15
+0 octopus-relay-3v.dat
+1 Relay 3V
+2 15
+0 octopus-relay-5v.dat
+1 Relay 5V
+2 15
+0 octopus-solar-power.dat
+1 Solar Power Module
+2 15
+0 bc-flex-3pin-cable.dat
+1 3-Pin Cable
+2 0
+0 bc-flex-4pin-cable.dat
+1 4-Pin I2C Cable
+2 0
+0 m74022ba7_20231225_063515.dat
+1 M3×10 Screw
+2 15
+0 kit-washer.dat
+1 Washer M3
+2 71
