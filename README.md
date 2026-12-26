@@ -45,6 +45,10 @@ Nine palettes to choose from the dropdown above the parts, in BrickCraft and in 
 
 If you already have a palette with one of these names, BrickCraft shows yours. Until version 1.5.2 the first four were two: *ELECFREAKS Electronics* and *ELECFREAKS Octopus*.
 
+## Robots that drive
+
+In BrickCraft 7.0.0 or newer, TPBot and Cutebot Pro drive in *Play*, with a motor on each side. Their speed is from ELECFREAKS' program; the strength of their motors is a guess.
+
 ## Cables and sockets
 
 In BrickCraft, *Flexible* gets seven cables: RJ11, servo, motor, 3-pin, 4-pin (I2C), RJ11 to 3-pin and RJ11 to 4-pin. *RJ11 to 3-pin* runs from a sensor's RJ11 socket to a 3-pin port. *RJ11 to 4-pin* runs from a sensor's RJ11 socket to a board's four I2C pins (G, 3V, 19, 20), like the cable that comes with ELECFREAKS' AI Lens. Choose one, click the mark on a module, then the mark on the board. The cable has its plugs and bends again when you move a part. The micro:bit and the Adafruit CLUE push into the slot of the Nezha Expansion Board V1, Nezha Pro Breakout Board, Wukong, Cutebot Pro and TPBot, and the OLED display's pins into the I2C header of the Wukong and the Cutebot Pro.
