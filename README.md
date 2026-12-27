@@ -59,7 +59,7 @@ In Stud.io most parts snap together by their pins, holes, clips and bars (screw 
 
 ## Lights
 
-In BrickCraft, the lights of the Nezha V1, Nezha Pro and Wukong boards, the LED modules, the LED ring and the OLED screen can be switched one by one: select the part and tick them under *Lights* at the side, each in its own colour and brightness. The LEDs of the BBC micro:bit, the 4-Digit 7-Segment Display and the 8×16 LED Matrix are shown as a picture there: choose a colour and draw on it. The micro:bit's picture also has its microphone light and, from the back of the board, the power and USB lights.
+In BrickCraft, the lights of the Nezha V1 and Nezha Pro boards, the LED modules, the LED ring and the OLED screen can be switched one by one: select the part and tick them under *Lights* at the side, each in its own colour and brightness. The LEDs of the BBC micro:bit, the Wukong (its four rainbow LEDs and the eight blue lights under the board), the 4-Digit 7-Segment Display and the 8×16 LED Matrix are shown as a picture there: choose a colour and draw on it. The micro:bit's picture also has its microphone light and, from the back of the board, the power and USB lights.
 
 The Adafruit CLUE has four: its screen, the two white LEDs beside the light sensor (one switch for both, as on the board), and on its back the NeoPixel and the red LED.
 
@@ -249,6 +249,10 @@ Eight more PlanetX modules, made for BrickCraft the same way. All but the AI Len
 | MQ3 Gas Sensor | MQ3 Gas Sensor | `planetx-mq3` |
 | MQ5 Gas Sensor | MQ5 Gas Sensor | `planetx-mq5` |
 | RTC Clock Module | RTC Clock Module | `planetx-rtc` |
+
+## Wukong Expansion Board
+
+Redrawn for this bundle from photos of a newer board, without the buzzer switch of the first version. The LEGO base takes the colour you give the part; the board always stays bluish white and everything on it keeps its own colour. The base, pins and connectors are from ELECFREAKS' own model. The base's four corner holes hold the board's screws, so no pin goes in there.
 
 ## BBC micro:bit
 

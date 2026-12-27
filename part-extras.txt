@@ -235,11 +235,20 @@ conn TPBOT = PinHole 55 -137 109.6  0 0 1  -16.7 0
 # Lights: spots that can be switched on. Off until then.
 # Nezha V1: the power light beside the button
 lamp 哪吒扩展板V1 = all  -22.7 -64.2 51.2  -17.5 -61 56.4  60 140 255 40 Power
-# Wukong: the four LEDs, named as printed on the board
+# The Wukong's eight blue lights under the board and its four rainbow LEDs, from the top left to the
+# bottom right, as BrickCraft turns their picture by the first and the last.
+lamp wukong~2 = 9  -49.7 -30.3 44  -45.3 -28.5 48.4  40 110 255 30 Blue 1
+lamp wukong~2 = 9  45.3 -30.3 44  49.7 -28.5 48.4  40 110 255 30 Blue 2
+lamp wukong~2 = 9  -70.2 -30.3 29.4  -65.8 -28.5 33.8  40 110 255 30 Blue 3
+lamp wukong~2 = 9  65.8 -30.3 29.4  70.2 -28.5 33.8  40 110 255 30 Blue 4
 lamp wukong~2 = all  36.9 -37.7 36.55  48.5 -36.8 48.15  255 255 255 40 LED0
 lamp wukong~2 = all  -49.74 -37.7 36.55  -38.14 -36.8 48.15  255 255 255 40 LED1
 lamp wukong~2 = all  -49.74 -37.7 -46.37  -38.14 -36.8 -34.77  255 255 255 40 LED2
 lamp wukong~2 = all  36.9 -37.7 -46.37  48.5 -36.8 -34.77  255 255 255 40 LED3
+lamp wukong~2 = 9  -70.2 -30.3 -33.8  -65.8 -28.5 -29.4  40 110 255 30 Blue 5
+lamp wukong~2 = 9  65.8 -30.3 -33.8  70.2 -28.5 -29.4  40 110 255 30 Blue 6
+lamp wukong~2 = 9  -49.7 -30.3 -48.4  -45.3 -28.5 -44  40 110 255 30 Blue 7
+lamp wukong~2 = 9  45.3 -30.3 -48.4  49.7 -28.5 -44  40 110 255 30 Blue 8
 # LED modules
 lamp LED-红 = 4  -15.1 -41.48 -11.35  7.6 -12.53 10.17  255 40 30 6 LED
 lamp LED-绿 = 2  -15.1 -41.48 -10.8  7.6 -12.53 10.72  40 255 60 6 LED
