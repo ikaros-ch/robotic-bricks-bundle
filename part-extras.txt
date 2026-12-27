@@ -277,6 +277,23 @@ lamp Cutebot = 226  -97.8 -23 9.2  -89 -22.8 18  255 255 255 40 Under left
 lamp Cutebot = 226  89 -23 9.2  97.8 -22.8 18  255 255 255 40 Under right
 lamp Cutebot = 9  -16.9 -32.4 95.2  -13.1 -30.4 98.8  40 140 255 30 Line left
 lamp Cutebot = 9  13.1 -32.4 95.2  16.9 -30.4 98.8  40 140 255 30 Line right
+# Cutebot Pro: the headlights, the four line sensor lights in front and the two rainbow LEDs under the wings
+lamp Cutebot Pro = 79  -91.5 -73.3 117.8  -69.7 -51.5 146.6  255 255 255 12 Headlight left
+lamp Cutebot Pro = 79  69.7 -73.3 117.8  91.5 -51.5 146.6  255 255 255 12 Headlight right
+lamp Cutebot Pro = 9  -17.1 -51.6 149  -12.9 -51.2 153.2  60 80 255 30 Line 1
+lamp Cutebot Pro = 9  -7.1 -51.6 151.5  -2.9 -51.2 155.7  60 80 255 30 Line 2
+lamp Cutebot Pro = 9  2.9 -51.6 151.5  7.1 -51.2 155.7  60 80 255 30 Line 3
+lamp Cutebot Pro = 9  12.9 -51.6 149  17.1 -51.2 153.2  60 80 255 30 Line 4
+lamp Cutebot Pro = 226  -125 -43.9 18.3  -116.2 -43.7 27.1  255 255 255 40 Under left
+lamp Cutebot Pro = 226  116.2 -43.9 18.3  125 -43.7 27.1  255 255 255 40 Under right
+lamp Cutebot Pro with Ports = 79  -91.5 -73.3 117.8  -69.7 -51.5 146.6  255 255 255 12 Headlight left
+lamp Cutebot Pro with Ports = 79  69.7 -73.3 117.8  91.5 -51.5 146.6  255 255 255 12 Headlight right
+lamp Cutebot Pro with Ports = 9  -17.1 -51.6 149  -12.9 -51.2 153.2  60 80 255 30 Line 1
+lamp Cutebot Pro with Ports = 9  -7.1 -51.6 151.5  -2.9 -51.2 155.7  60 80 255 30 Line 2
+lamp Cutebot Pro with Ports = 9  2.9 -51.6 151.5  7.1 -51.2 155.7  60 80 255 30 Line 3
+lamp Cutebot Pro with Ports = 9  12.9 -51.6 149  17.1 -51.2 153.2  60 80 255 30 Line 4
+lamp Cutebot Pro with Ports = 226  -125 -43.9 18.3  -116.2 -43.7 27.1  255 255 255 40 Under left
+lamp Cutebot Pro with Ports = 226  116.2 -43.9 18.3  125 -43.7 27.1  255 255 255 40 Under right
 # LED modules
 lamp LED-红 = 4  -15.1 -41.48 -11.35  7.6 -12.53 10.17  255 40 30 6 LED
 lamp LED-绿 = 2  -15.1 -41.48 -10.8  7.6 -12.53 10.72  40 255 60 6 LED
