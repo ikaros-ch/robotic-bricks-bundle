@@ -1,6 +1,6 @@
 # Robotic Bricks Bundle
 
-153 custom parts for building micro:bit robots in [BrickCraft](https://github.com/ikaros-ch/brickcraft) and [BrickLink Studio](https://www.bricklink.com/v3/studio/download.page) (Stud.io): ELECFREAKS boards, robots, motors, sensors, Octopus modules, cables and a few kit pieces, and the Adafruit CLUE, with palettes of what is in five ELECFREAKS kits.
+155 custom parts for building micro:bit robots in [BrickCraft](https://github.com/ikaros-ch/brickcraft) and [BrickLink Studio](https://www.bricklink.com/v3/studio/download.page) (Stud.io): ELECFREAKS boards, robots, motors, sensors, Octopus modules, cables and a few kit pieces, and the Adafruit CLUE, with palettes of what is in five ELECFREAKS kits.
 
 **[Download robotic-bricks.brick](https://github.com/ikaros-ch/robotic-bricks-bundle/releases/latest/download/robotic-bricks.brick)** (37 MB)
 
@@ -35,7 +35,7 @@ Nine palettes to choose from the dropdown above the parts, in BrickCraft and in 
 |---|---|
 | PlanetX Sensors | 44 sensors, cameras, buttons, lights, displays and other modules, with their RJ11 cables and the M3 screw and washer |
 | Octopus Sensors | 73 sensors, buttons, lights, displays and other modules, with their 3-pin and 4-pin cables and the M3 screw and washer |
-| ELECFREAKS Boards | Nezha V1, Nezha Pro (V2) and Wukong, the robots Cutebot Pro and TPBot, and the motors, servos and cables that go with them |
+| ELECFREAKS Boards | Nezha V1, Nezha Pro (V2) and Wukong, the robots Cutebot, Cutebot Pro and TPBot, and the motors, servos and cables that go with them |
 | Microcontrollers | BBC micro:bit and Adafruit CLUE |
 | ELECFREAKS Nezha 48 in 1 Inventor's Kit | 84 kinds of piece |
 | ELECFREAKS Nezha Inventor's Kit V2 | 86 kinds of piece |
@@ -47,19 +47,19 @@ If you already have a palette with one of these names, BrickCraft shows yours. U
 
 ## Robots that drive
 
-In BrickCraft 7.0.0 or newer, TPBot and Cutebot Pro drive in *Play*, with a motor on each side. Their speed is from ELECFREAKS' program; the strength of their motors is a guess.
+In BrickCraft 7.0.0 or newer, TPBot, Cutebot and Cutebot Pro drive in *Play*, with a motor on each side. Their speed is from ELECFREAKS' program and wiki; the strength of their motors is a guess.
 
 ## Cables and sockets
 
-In BrickCraft, *Flexible* gets seven cables: RJ11, servo, motor, 3-pin, 4-pin (I2C), RJ11 to 3-pin and RJ11 to 4-pin. *RJ11 to 3-pin* runs from a sensor's RJ11 socket to a 3-pin port. *RJ11 to 4-pin* runs from a sensor's RJ11 socket to a board's four I2C pins (G, 3V, 19, 20), like the cable that comes with ELECFREAKS' AI Lens. Choose one, click the mark on a module, then the mark on the board. The cable has its plugs and bends again when you move a part. The micro:bit and the Adafruit CLUE push into the slot of the Nezha Expansion Board V1, Nezha Pro Breakout Board, Wukong, Cutebot Pro and TPBot, and the OLED display's pins into the I2C header of the Wukong and the Cutebot Pro.
+In BrickCraft, *Flexible* gets seven cables: RJ11, servo, motor, 3-pin, 4-pin (I2C), RJ11 to 3-pin and RJ11 to 4-pin. *RJ11 to 3-pin* runs from a sensor's RJ11 socket to a 3-pin port. *RJ11 to 4-pin* runs from a sensor's RJ11 socket to a board's four I2C pins (G, 3V, 19, 20), like the cable that comes with ELECFREAKS' AI Lens. Choose one, click the mark on a module, then the mark on the board. The cable has its plugs and bends again when you move a part. The micro:bit and the Adafruit CLUE push into the slot of the Nezha Expansion Board V1, Nezha Pro Breakout Board, Wukong, Cutebot, Cutebot Pro and TPBot, and the OLED display's pins into the I2C header of the Wukong, the Cutebot and the Cutebot Pro. The Cutebot Ultrasonic Sensor fits only the Cutebot and the Cutebot Pro, in the front row of their double socket.
 
 A screw's shaft is a bar and every screw hole a clip, so the M3×10 and M4 screws snap into the screw holes of the modules, into the washer and the nut, and into LEGO pin holes. On parts that have pin holes too (the RJ11 sensors, Cutebot Pro and the Nezha Pro Breakout Board), the screw holes work in BrickCraft only. Clips and bars have no size there, so a screw also snaps into a hole that is too small for the real one.
 
-In Stud.io most parts snap together by their pins, holes, clips and bars (screw snapping is not tested there). Place these by hand, as they have no connection data there: the micro:bit, the Adafruit CLUE, TPBot, the Octopus Christmas Tree LED, EL Driver, OLED Display, Rainbow LED Strip, RFID Sensor, Snowflake Buzzer, Water Pump and Wind Speed Sensor, the cables, maps and stickers, the screwdriver and the pin puller. The cables are straight and rigid.
+In Stud.io most parts snap together by their pins, holes, clips and bars (screw snapping is not tested there). Place these by hand, as they have no connection data there: the micro:bit, the Adafruit CLUE, TPBot, the Cutebot and its ultrasonic sensor, the Octopus Christmas Tree LED, EL Driver, OLED Display, Rainbow LED Strip, RFID Sensor, Snowflake Buzzer, Water Pump and Wind Speed Sensor, the cables, maps and stickers, the screwdriver and the pin puller. The cables are straight and rigid.
 
 ## Lights
 
-In BrickCraft, the lights of the Nezha V1 and Nezha Pro boards, the LED modules, the LED ring and the OLED screen can be switched one by one: select the part and tick them under *Lights* at the side, each in its own colour and brightness. The LEDs of the BBC micro:bit, the Wukong (its four rainbow LEDs and the eight blue lights under the board), the 4-Digit 7-Segment Display and the 8×16 LED Matrix are shown as a picture there: choose a colour and draw on it. The micro:bit's picture also has its microphone light and, from the back of the board, the power and USB lights.
+In BrickCraft, the lights of the Nezha V1 and Nezha Pro boards, the Cutebot (headlights, the two LEDs under its wings and the two line sensor lights), the LED modules, the LED ring and the OLED screen can be switched one by one: select the part and tick them under *Lights* at the side, each in its own colour and brightness. The LEDs of the BBC micro:bit, the Wukong (its four rainbow LEDs and the eight blue lights under the board), the 4-Digit 7-Segment Display and the 8×16 LED Matrix are shown as a picture there: choose a colour and draw on it. The micro:bit's picture also has its microphone light and, from the back of the board, the power and USB lights.
 
 The Adafruit CLUE has four: its screen, the two white LEDs beside the light sensor (one switch for both, as on the board), and on its back the NeoPixel and the red LED.
 
@@ -67,7 +67,7 @@ The Adafruit CLUE has four: its screen, the two white LEDs beside the light sens
 
 | Bundle | What is in it | Get it |
 |---|---|---|
-| Robotic bricks | 153 parts for micro:bit robots, with their RJ11, 3-pin, I2C, RJ11 to 3-pin, RJ11 to 4-pin, servo and motor cables, their lights, and 9 palettes | [Download](https://github.com/ikaros-ch/robotic-bricks-bundle/releases/latest/download/robotic-bricks.brick) |
+| Robotic bricks | 155 parts for micro:bit robots, with their RJ11, 3-pin, I2C, RJ11 to 3-pin, RJ11 to 4-pin, servo and motor cables, their lights, and 9 palettes | [Download](https://github.com/ikaros-ch/robotic-bricks-bundle/releases/latest/download/robotic-bricks.brick) |
 
 A `.brick` file is a zip. This one holds the files of this repository: `parts`, `connectivity`, `collider` and `palettes` for both programs, and `bundle.json`, `part-extras.txt` and `flexible` with the names, sockets, lights and cables for BrickCraft.
 
@@ -130,13 +130,15 @@ A `.brick` file is a zip. This one holds the files of this repository: `parts`, 
 
 ## Added for BrickCraft
 
-24 parts made with BrickCraft. The servos, the DC motor and Cutebot Pro with Ports are changed copies of models from the table above.
+26 parts made with BrickCraft. The servos, the DC motor and Cutebot Pro with Ports are changed copies of models from the table above. The Cutebot and its ultrasonic sensor are drawn from the pictures and sizes in ELECFREAKS' wiki; their heights are partly worked out from the photo.
 
 | Part | Name in Stud.io | File |
 |---|---|---|
 | 3-Pin Cable | 3-Pin Cable | `bc-flex-3pin-cable` |
 | 4-Pin I2C Cable | 4-Pin I2C Cable | `bc-flex-4pin-cable` |
 | Cross Screwdriver | Cross Screwdriver | `kit-screwdriver` |
+| Cutebot | Cutebot | `cutebot` |
+| Cutebot Ultrasonic Sensor | Cutebot Ultrasonic Sensor | `cutebot-sonar` |
 | Cutebot Pro with Ports | Cutebot Pro with Ports | `cutebot-pro-ports` |
 | DC Motor Cable | DC Motor Cable | `bc-flex-motor-cable` |
 | Geekservo Continuous Servo, Green | Geekservo Continuous Servo, Green | `geekservo-continuous-green` |

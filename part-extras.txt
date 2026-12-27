@@ -5,6 +5,9 @@
 # module's four I2C pins and a board's I2C header.
 plug Edge = EdgeSlot
 plug I2cPins = I2cPort
+# The ultrasonic sensor of the Cutebot and Cutebot Pro goes only into the front row of their double socket; the row
+# behind it is I2C.
+plug SonarPins = SonarPort
 
 # ELECFREAKS micro:bit boards and modules (Studio custom parts)
 name microbit = BBC micro:bit
@@ -109,6 +112,24 @@ conn Cutebot Pro with Ports = ThreePin 64.78 -85.6 -147.81  0 -1 0  1.2222 13
 conn Cutebot Pro with Ports = ThreePin 58.82 -85.6 -149.99  0 -1 0  1.2222 13
 conn Cutebot Pro with Ports = ThreePin 52.85 -85.6 -152.16  0 -1 0  1.2222 13
 conn Cutebot Pro with Ports = MotorPort 55.2 -84.7 47.4  0 -1 0  3 10
+# The Cutebot: the micro:bit's slot, the rows IIC and SONAR in front of it, and the pins S1, S2 (servos), P1 and P2
+# at the tail, with the signal at the print's S. Its six 3 mm screw holes are Clips below the board.
+conn Cutebot = EdgeSlot 0 -54.64 19.8  0 -1 0  2
+conn Cutebot = I2cPort 0 -51.8 51.75  0 -1 0  2
+conn Cutebot = SonarPort 0 -51.8 58.05  0 -1 0  2
+conn Cutebot Pro = SonarPort 0.1 -72.6 103.7  0 -1 0  2
+conn Cutebot Pro with Ports = SonarPort 0.1 -72.6 103.7  0 -1 0  2
+conn Cutebot = ThreePin -33 -64.7 -96.45  0 -1 0  1.7778 13
+conn Cutebot = ThreePin -30.75 -64.7 -90.45  0 -1 0  1.7778 13
+conn Cutebot = ThreePin 33.15 -64.7 -96.45  0 -1 0  2.2222 13
+conn Cutebot = ThreePin 30.9 -64.7 -90.45  0 -1 0  2.2222 13
+conn Cutebot Ultrasonic Sensor = SonarPins 0 0 0  0 1 0  0 -15
+conn Cutebot = Clip -40.05 -30.5 71.1  0 1 0  0 4
+conn Cutebot = Clip 40.05 -30.5 71.1  0 1 0  0 4
+conn Cutebot = Clip -72.4 -30.5 2.4  0 1 0  0 4
+conn Cutebot = Clip 72.4 -30.5 2.4  0 1 0  0 4
+conn Cutebot = Clip -72.4 -30.5 -68.4  0 1 0  0 4
+conn Cutebot = Clip 72.4 -30.5 -68.4  0 1 0  0 4
 # ELECFREAKS Octopus modules: their 3-pin sockets, and the OLED's pins.
 conn Octopus Line-Following Sensor = ThreePin -52.1 -11.25 28  -1 0 0  0 7
 conn Octopus Line-Following Sensor = ThreePin 52.1 -11.25 28  1 0 0  0 7
@@ -249,6 +270,13 @@ lamp wukong~2 = 9  -70.2 -30.3 -33.8  -65.8 -28.5 -29.4  40 110 255 30 Blue 5
 lamp wukong~2 = 9  65.8 -30.3 -33.8  70.2 -28.5 -29.4  40 110 255 30 Blue 6
 lamp wukong~2 = 9  -49.7 -30.3 -48.4  -45.3 -28.5 -44  40 110 255 30 Blue 7
 lamp wukong~2 = 9  45.3 -30.3 -48.4  49.7 -28.5 -44  40 110 255 30 Blue 8
+# Cutebot: the headlights, the two rainbow LEDs under the wings and the blue lights of the line sensors
+lamp Cutebot = 79  -76.7 -50.6 59.9  -56.7 -30.4 87.6  255 255 255 12 Headlight left
+lamp Cutebot = 79  56.7 -50.6 59.9  76.7 -30.4 87.6  255 255 255 12 Headlight right
+lamp Cutebot = 226  -97.8 -23 9.2  -89 -22.8 18  255 255 255 40 Under left
+lamp Cutebot = 226  89 -23 9.2  97.8 -22.8 18  255 255 255 40 Under right
+lamp Cutebot = 9  -16.9 -32.4 95.2  -13.1 -30.4 98.8  40 140 255 30 Line left
+lamp Cutebot = 9  13.1 -32.4 95.2  16.9 -30.4 98.8  40 140 255 30 Line right
 # LED modules
 lamp LED-红 = 4  -15.1 -41.48 -11.35  7.6 -12.53 10.17  255 40 30 6 LED
 lamp LED-绿 = 2  -15.1 -41.48 -10.8  7.6 -12.53 10.72  40 255 60 6 LED
@@ -680,3 +708,8 @@ wheel Cutebot Pro with Ports = -115.8 -64.7 -65.1  -1 0 0  66 52  200 5
 wheel Cutebot Pro with Ports = 115.8 -64.7 -65.1  -1 0 0  66 52  200 5
 ball Cutebot Pro with Ports = 0 -19.9 119.9  20
 grams Cutebot Pro with Ports = 185
+# The Cutebot's motors do 300 turns a minute, by its wiki.
+wheel Cutebot = -98 -43 -41.3  -1 0 0  43.5 24  300 3
+wheel Cutebot = 98 -43 -41.3  -1 0 0  43.5 24  300 3
+ball Cutebot = 0 -12.3 89  12.3
+grams Cutebot = 160
