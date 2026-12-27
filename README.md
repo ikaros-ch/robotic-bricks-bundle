@@ -59,7 +59,7 @@ In Stud.io most parts snap together by their pins, holes, clips and bars (screw 
 
 ## Lights
 
-In BrickCraft, the lights of the Nezha V1 and Nezha Pro boards, the Cutebot (headlights, the two LEDs under its wings and the two line sensor lights), the LED modules, the LED ring and the OLED screen can be switched one by one: select the part and tick them under *Lights* at the side, each in its own colour and brightness. The LEDs of the BBC micro:bit, the Wukong (its four rainbow LEDs and the eight blue lights under the board), the 4-Digit 7-Segment Display and the 8×16 LED Matrix are shown as a picture there: choose a colour and draw on it. The micro:bit's picture also has its microphone light and, from the back of the board, the power and USB lights.
+In BrickCraft, the lights of the Nezha V1 and Nezha Pro boards, the Cutebot (headlights, the two LEDs under its wings and the two line sensor lights), Cutebot Pro (headlights, the four small lights in front and the two rainbow LEDs under the board), the LED modules, the LED ring and the OLED screen can be switched one by one: select the part and tick them under *Lights* at the side, each in its own colour and brightness. The LEDs of the BBC micro:bit, the Wukong (its four rainbow LEDs and the eight blue lights under the board), TPBot (the eleven lights in its visor and the power light behind), the 4-Digit 7-Segment Display and the 8×16 LED Matrix are shown as a picture there: choose a colour and draw on it. The micro:bit's picture also has its microphone light and, from the back of the board, the power and USB lights.
 
 The Adafruit CLUE has four: its screen, the two white LEDs beside the light sensor (one switch for both, as on the board), and on its back the NeoPixel and the red LED.
 
@@ -130,7 +130,7 @@ A `.brick` file is a zip. This one holds the files of this repository: `parts`, 
 
 ## Added for BrickCraft
 
-26 parts made with BrickCraft. The servos, the DC motor and Cutebot Pro with Ports are changed copies of models from the table above. The Cutebot and its ultrasonic sensor are drawn from the pictures and sizes in ELECFREAKS' wiki; their heights are partly worked out from the photo.
+26 parts made with BrickCraft. The servos, the DC motor and Cutebot Pro with Ports are changed copies of models from the table above. The Cutebot and its ultrasonic sensor are drawn from the pictures and sizes in ELECFREAKS' wiki; their heights are partly worked out from the photo. The bodies and boards of TPBot and both Cutebot Pros are ELECFREAKS' own models; their wheels, lights and small details are redrawn from photos and the wiki, in the real colours.
 
 | Part | Name in Stud.io | File |
 |---|---|---|

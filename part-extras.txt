@@ -294,6 +294,19 @@ lamp Cutebot Pro with Ports = 9  2.9 -51.6 151.5  7.1 -51.2 155.7  60 80 255 30 
 lamp Cutebot Pro with Ports = 9  12.9 -51.6 149  17.1 -51.2 153.2  60 80 255 30 Line 4
 lamp Cutebot Pro with Ports = 226  -125 -43.9 18.3  -116.2 -43.7 27.1  255 255 255 40 Under left
 lamp Cutebot Pro with Ports = 226  116.2 -43.9 18.3  125 -43.7 27.1  255 255 255 40 Under right
+# TPBot: the lights in its visor, from the left as you look at its face, and the power light behind
+lamp TPBOT = 72  129.8 -187.45 -103.8  130.5 -182.85 -99.2  40 255 90 30 LED 1
+lamp TPBOT = 72  129.8 -187.45 -92.3  130.5 -182.85 -87.7  40 255 90 30 LED 2
+lamp TPBOT = 72  129.8 -187.45 -80.3  130.5 -182.85 -75.7  40 255 90 30 LED 3
+lamp TPBOT = 72  129.8 -187.45 -68.3  130.5 -182.85 -63.7  40 255 90 30 LED 4
+lamp TPBOT = 72  129.8 -187.45 -10.3  130.5 -182.85 -5.7  40 255 90 30 LED 5
+lamp TPBOT = 72  129.8 -187.45 -2.3  130.5 -182.85 2.3  40 255 90 30 LED 6
+lamp TPBOT = 72  129.8 -187.45 5.7  130.5 -182.85 10.3  40 255 90 30 LED 7
+lamp TPBOT = 72  129.8 -187.45 63.7  130.5 -182.85 68.3  40 255 90 30 LED 8
+lamp TPBOT = 72  129.8 -187.45 75.7  130.5 -182.85 80.3  40 255 90 30 LED 9
+lamp TPBOT = 72  129.8 -187.45 87.7  130.5 -182.85 92.3  40 255 90 30 LED 10
+lamp TPBOT = 72  129.8 -187.45 99.2  130.5 -182.85 103.8  40 255 90 30 LED 11
+lamp TPBOT = 4  -140.1 -78.5 16.5  -139.3 -74.3 20.7  255 30 30 30 Power
 # LED modules
 lamp LED-红 = 4  -15.1 -41.48 -11.35  7.6 -12.53 10.17  255 40 30 6 LED
 lamp LED-绿 = 2  -15.1 -41.48 -10.8  7.6 -12.53 10.72  40 255 60 6 LED
