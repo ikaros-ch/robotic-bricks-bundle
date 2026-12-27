@@ -73,14 +73,13 @@ A `.brick` file is a zip. This one holds the files of this repository: `parts`, 
 
 ## Boards, robots, motors and sensors
 
-51 files that came without an author or a licence. They look like ELECFREAKS' own models of their products. Most of their connection files (pins and holes) are rewritten here in the format that Stud.io reads from its custom parts folder; the connections are the same. The Nezha Expansion Board V1's connections, and the collision boxes of both Nezha boards, are new.
+50 files that came without an author or a licence. They look like ELECFREAKS' own models of their products. Most of their connection files (pins and holes) are rewritten here in the format that Stud.io reads from its custom parts folder; the connections are the same. The Nezha Expansion Board V1's connections, and the collision boxes of both Nezha boards, are new.
 
 | Part | Name in Stud.io | File |
 |---|---|---|
 | 4-Channel Line-Tracking Sensor | 四路巡线 | `mbbb97f15_2022429_102206` |
 | 4-Digit 7-Segment Display | 7段4位数码管 | `mbbb97f15_2022721_045623` |
 | AI Camera | AI摄像头 | `mbbb97f15_2022421_065204` |
-| BBC micro:bit | microbit | `mab683cca_20211022_103853` |
 | BME280 Environment Sensor | BME280 | `bme280` |
 | Button Module | 按钮 | `mab683cca_20211019_085740` |
 | Colour Sensor | 颜色识别传感器 | `m74022ba7_202559_030054` |
@@ -250,6 +249,14 @@ Eight more PlanetX modules, made for BrickCraft the same way. All but the AI Len
 | MQ3 Gas Sensor | MQ3 Gas Sensor | `planetx-mq3` |
 | MQ5 Gas Sensor | MQ5 Gas Sensor | `planetx-mq5` |
 | RTC Clock Module | RTC Clock Module | `planetx-rtc` |
+
+## BBC micro:bit
+
+The micro:bit V2 (V2.21), drawn for this bundle from photos of the board: the front with its buttons, logo and LEDs, and the back with the speaker, chips, antenna, connectors and print. The triangles in the corner and next to the A and B buttons take the colour you give the part, as real boards come in several; everything else keeps its own colour.
+
+| Part | Name in Stud.io | File |
+|---|---|---|
+| BBC micro:bit | microbit | `mab683cca_20211022_103853` |
 
 ## Adafruit CLUE
 
