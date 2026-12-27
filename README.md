@@ -47,7 +47,7 @@ If you already have a palette with one of these names, BrickCraft shows yours. U
 
 ## Robots that drive
 
-In BrickCraft 7.0.0 or newer, TPBot, Cutebot and Cutebot Pro drive in *Play*, with a motor on each side. Their speed is from ELECFREAKS' program and wiki; the strength of their motors is a guess.
+In BrickCraft 7.0.0 or newer, TPBot, Cutebot and Cutebot Pro drive in *Play*, with a motor on each side. Their speed is from ELECFREAKS' program and wiki, and so is the strength of the Cutebot Pro's motors (version 2); that of the other two is a guess. From BrickCraft 7.6.3 on, the Geekservos and the Nezha Pro Smart Motor have the speed and strength that their makers and sellers give; older versions use the same rough numbers for all of them.
 
 In BrickCraft 7.4.0 or newer, *Play* and *Movement* have a *Realistic* switch. With it, the Nezha, Wukong, Cutebot and TPBot boards only run with a micro:bit or CLUE in their slot, and what hangs on them needs a cable.
 
