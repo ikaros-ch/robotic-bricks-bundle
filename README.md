@@ -59,7 +59,7 @@ In Stud.io most parts snap together by their pins, holes, clips and bars (screw 
 
 ## Lights
 
-In BrickCraft, the lights of the Nezha V1, Nezha Pro and Wukong boards, the LED modules, the LED ring and the OLED screen can be switched one by one: select the part and tick them under *Lights* at the side, each in its own colour and brightness. The LEDs of the BBC micro:bit, the 4-Digit 7-Segment Display and the 8×16 LED Matrix are shown as a picture there: choose a colour and draw on it.
+In BrickCraft, the lights of the Nezha V1, Nezha Pro and Wukong boards, the LED modules, the LED ring and the OLED screen can be switched one by one: select the part and tick them under *Lights* at the side, each in its own colour and brightness. The LEDs of the BBC micro:bit, the 4-Digit 7-Segment Display and the 8×16 LED Matrix are shown as a picture there: choose a colour and draw on it. The micro:bit's picture also has its microphone light and, from the back of the board, the power and USB lights.
 
 The Adafruit CLUE has four: its screen, the two white LEDs beside the light sensor (one switch for both, as on the board), and on its back the NeoPixel and the red LED.
 
