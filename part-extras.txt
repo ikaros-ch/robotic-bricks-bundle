@@ -743,3 +743,13 @@ wheel Cutebot = -98 -43 -41.3  -1 0 0  43.5 24  300 3
 wheel Cutebot = 98 -43 -41.3  -1 0 0  43.5 24  300 3
 ball Cutebot = 0 -12.3 89  12.3
 grams Cutebot = 160
+
+# What a board needs to run: the socket that must have something in it, and what belongs there. For BrickCraft's
+# Realistic switch: without it nothing that hangs on the board has power.
+power 哪吒扩展板V1 = EdgeSlot micro:bit / CLUE
+power me67ba613_2024627_030005 = EdgeSlot micro:bit / CLUE
+power wukong~2 = EdgeSlot micro:bit / CLUE
+power Cutebot Pro = EdgeSlot micro:bit / CLUE
+power Cutebot Pro with Ports = EdgeSlot micro:bit / CLUE
+power TPBOT = EdgeSlot micro:bit / CLUE
+power Cutebot = EdgeSlot micro:bit / CLUE

@@ -49,6 +49,8 @@ If you already have a palette with one of these names, BrickCraft shows yours. U
 
 In BrickCraft 7.0.0 or newer, TPBot, Cutebot and Cutebot Pro drive in *Play*, with a motor on each side. Their speed is from ELECFREAKS' program and wiki; the strength of their motors is a guess.
 
+In BrickCraft 7.4.0 or newer, *Play* and *Movement* have a *Realistic* switch. With it, the Nezha, Wukong, Cutebot and TPBot boards only run with a micro:bit or CLUE in their slot, and what hangs on them needs a cable.
+
 ## Cables and sockets
 
 In BrickCraft, *Flexible* gets seven cables: RJ11, servo, motor, 3-pin, 4-pin (I2C), RJ11 to 3-pin and RJ11 to 4-pin. *RJ11 to 3-pin* runs from a sensor's RJ11 socket to a 3-pin port. *RJ11 to 4-pin* runs from a sensor's RJ11 socket to a board's four I2C pins (G, 3V, 19, 20), like the cable that comes with ELECFREAKS' AI Lens. Choose one, click the mark on a module, then the mark on the board. The cable has its plugs and bends again when you move a part. The micro:bit and the Adafruit CLUE push into the slot of the Nezha Expansion Board V1, Nezha Pro Breakout Board, Wukong, Cutebot, Cutebot Pro and TPBot, and the OLED display's pins into the I2C header of the Wukong, the Cutebot and the Cutebot Pro. The Cutebot Ultrasonic Sensor fits only the Cutebot and the Cutebot Pro, in the front row of their double socket.
